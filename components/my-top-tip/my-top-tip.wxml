@@ -1,0 +1,9 @@
+<view>
+    <view class="tipsWrap" wx:if="{{showTips}}">
+        <view class="arrow"></view>
+        <view class="tipsContent">
+            <text class="tipsText">添加到我的小程序，下次使用更便捷</text>
+            <text bindtap="closeTips" class="closeIcon tipsText">X</text>
+        </view>
+    </view>
+</view>

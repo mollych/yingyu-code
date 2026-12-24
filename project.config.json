@@ -1,0 +1,20 @@
+{
+  "description": "反编译还原项目 - 英语单词自然拼读",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "ignoreDevUnusedFiles": false
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.16.1",
+  "appid": "wx275eba8a98290302",
+  "projectname": "english-code",
+  "condition": {},
+  "isGameTourist": false
+}

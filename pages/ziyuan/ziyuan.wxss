@@ -1,0 +1,482 @@
+page {
+    background: #f5f6fc;
+    color: #22284a;
+}
+
+.resource-page button {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    border: 0;
+    box-sizing: border-box;
+    color: inherit;
+    display: -webkit-flex;
+    display: flex;
+    font-size: inherit;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    width: auto;
+}
+
+.resource-page button::after {
+    border: 0;
+}
+
+.resource-page .pressed {
+    opacity: .76;
+    -webkit-transform: scale(.985);
+    transform: scale(.985);
+}
+
+.page-inner {
+    margin: 0 auto;
+    max-width: 720px;
+    padding: 0 16px;
+}
+
+.page-inner,.sky {
+    position: relative;
+}
+
+.sky {
+    overflow: hidden;
+    padding-bottom: 14px;
+}
+
+.sky::before {
+    background: linear-gradient(#6570ed,#8291ff);
+    border-radius: 0 0 50% 50%/0 0 30px 30px;
+    content: "";
+    inset: 0 -25% 42px;
+    position: absolute;
+}
+
+.intro {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    min-height: 107px;
+    padding: 0 0 4px 6px;
+}
+
+.intro-title {
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.intro-subtitle {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 7px;
+}
+
+.intro-art {
+    -webkit-flex: none;
+    flex: none;
+    height: 106px;
+    max-width: 160px;
+    width: 39%;
+}
+
+.shortcuts {
+    display: -webkit-flex;
+    display: flex;
+    gap: 12px;
+}
+
+.shortcuts .shortcut {
+    border-radius: 17px;
+    box-shadow: 0 5px 13px rgba(52,62,128,.09);
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+    gap: 7px;
+    -webkit-justify-content: center;
+    justify-content: center;
+    min-height: 62px;
+    padding: 10px 4px;
+}
+
+.shortcut-icon {
+    -webkit-flex: none;
+    flex: none;
+    height: 28px;
+    width: 28px;
+}
+
+.recommendations {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+}
+
+.section-heading {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 2px 4px 10px;
+}
+
+.section-title {
+    background: linear-gradient(transparent 73%,#ffe294 0,#ffe294 96%,transparent 0);
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.section-heading .follow-account {
+    border-radius: 18px;
+    box-shadow: 0 2px 8px rgba(20,103,68,.08);
+    color: #117952;
+    font-size: 14px;
+    font-weight: 600;
+    gap: 5px;
+    -webkit-justify-content: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0 13px;
+    white-space: nowrap;
+}
+
+.account-icon {
+    height: 19px;
+    width: 19px;
+}
+
+.recommendations .resource {
+    border-radius: 19px;
+    box-shadow: 0 3px 10px rgba(62,74,144,.045);
+    margin-bottom: 12px;
+    min-height: 88px;
+    padding: 15px 14px;
+    width: 100%;
+}
+
+.resource-icon {
+    border-radius: 15px;
+    -webkit-flex: none;
+    flex: none;
+    height: 54px;
+    width: 54px;
+}
+
+.initial {
+    background: #edf0ff;
+    color: #5561d3;
+    font-size: 24px;
+    line-height: 54px;
+    text-align: center;
+}
+
+.resource-copy {
+    -webkit-flex: 1;
+    flex: 1;
+    margin: 0 12px;
+    min-width: 0;
+    word-break: break-all;
+}
+
+.resource-title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.resource-desc {
+    color: #6e7691;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-top: 4px;
+}
+
+.open {
+    background: #eff0ff;
+    border-radius: 20px;
+    color: #545fda;
+    -webkit-flex: none;
+    flex: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 6px 14px;
+}
+
+.notice {
+    background: #fff;
+    border-radius: 18px;
+    color: #6e7691;
+    font-size: 15px;
+    padding: 40px 12px;
+    text-align: center;
+}
+
+.notice .retry {
+    color: #545fda;
+    margin: 10px auto 0;
+    padding: 10px 18px;
+}
+
+.backdrop {
+    background: rgba(18,22,62,.48);
+    inset: 0;
+    position: fixed;
+    z-index: 1;
+}
+
+.guide {
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 12px 38px rgba(18,22,62,.15);
+    box-sizing: border-box;
+    max-height: calc(100vh - 28px);
+    max-width: 380px;
+    padding: 22px;
+    position: fixed;
+    right: 16px;
+    top: 14px;
+    width: calc(100% - 32px);
+    z-index: 2;
+}
+
+.guide::before {
+    background: #fff;
+    border-radius: 3px;
+    content: "";
+    height: 16px;
+    position: absolute;
+    right: 49px;
+    top: -7px;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+    width: 16px;
+}
+
+.guide.account-panel {
+    left: 16px;
+    margin: 0 auto;
+    max-width: 328px;
+    overflow-y: auto;
+    text-align: center;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.account-panel::before {
+    display: none;
+}
+
+.account-panel .guide-heading {
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.account-qr {
+    display: block;
+    height: 212px;
+    margin: 0 auto;
+    max-width: 100%;
+    width: 212px;
+}
+
+.account-panel .guide-note {
+    margin-top: 10px;
+}
+
+.guide-heading,.step {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    gap: 10px;
+}
+
+.guide-heading {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.step {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 12px;
+}
+
+.number {
+    background: #eff0ff;
+    border-radius: 50%;
+    color: #545fda;
+    -webkit-flex: none;
+    flex: none;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 23px;
+    text-align: center;
+    width: 23px;
+}
+
+.guide-note {
+    color: #6e7691;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 16px;
+}
+
+.guide .guide-link {
+    color: #545fda;
+    display: inline;
+    font-weight: 600;
+}
+
+.guide .guide-done {
+    background: #606beb;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-top: 20px;
+    min-height: 44px;
+    width: 100%;
+}
+
+@media (max-width:374px) {
+    .page-inner {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .intro {
+        min-height: 94px;
+        padding-left: 2px;
+    }
+
+    .intro-title {
+        font-size: 20px;
+    }
+
+    .intro-subtitle {
+        font-size: 12px;
+    }
+
+    .intro-art {
+        height: 94px;
+        width: 37%;
+    }
+
+    .shortcuts {
+        gap: 8px;
+    }
+
+    .shortcuts .shortcut {
+        font-size: 13px;
+        gap: 4px;
+        min-height: 54px;
+    }
+
+    .shortcut-icon {
+        height: 23px;
+        width: 23px;
+    }
+
+    .recommendations .resource {
+        padding: 12px 10px;
+    }
+
+    .resource-icon {
+        height: 46px;
+        line-height: 46px;
+        width: 46px;
+    }
+
+    .resource-copy {
+        margin: 0 9px;
+    }
+
+    .resource-title {
+        font-size: 15px;
+    }
+
+    .open {
+        padding: 5px 10px;
+    }
+}
+
+@media (min-width:700px) {
+    .page-inner {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .intro {
+        min-height: 144px;
+        padding: 0 24px 4px 12px;
+    }
+
+    .intro-title {
+        font-size: 30px;
+    }
+
+    .intro-subtitle,.resource-desc {
+        font-size: 15px;
+    }
+
+    .intro-art {
+        height: 140px;
+        max-width: 208px;
+    }
+
+    .shortcuts {
+        gap: 18px;
+    }
+
+    .shortcuts .shortcut {
+        font-size: 18px;
+        gap: 12px;
+        min-height: 72px;
+    }
+
+    .section-heading {
+        padding: 16px 4px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .recommendations .resource {
+        margin-bottom: 16px;
+        padding: 18px 22px;
+    }
+
+    .resource-icon {
+        height: 64px;
+        line-height: 64px;
+        width: 64px;
+    }
+
+    .resource-copy {
+        margin: 0 20px;
+    }
+
+    .resource-title {
+        font-size: 19px;
+    }
+
+    .open {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+}

@@ -1,0 +1,20 @@
+<view ariaHidden="true" class="sky catalog-scenery">
+    <view class="hill"></view>
+    <view class="cloud cloud-1"></view>
+    <view class="cloud cloud-2"></view>
+</view>
+<view class="catalog">
+    <view class="catalog-status" wx:if="{{loading}}">正在加载课程目录…</view>
+    <view class="catalog-status" wx:elif="{{error}}">{{error}}<button bindtap="loadCatalog" size="mini">重新加载</button>
+    </view>
+    <view class="group" wx:for="{{groups}}" wx:for-item="group" wx:key="title">
+        <view class="section-name">{{group.title}}</view>
+        <view class="grid">
+            <navigator class="tile" hoverClass="pressed" url="/pages-phonics/pages/course/lesson?id={{item.id}}" wx:for="{{group.lessons}}" wx:key="id">
+                <text class="tile-label">{{item.label}}</text>
+                <text class="tile-sound">/{{item.ipa}}/</text>
+            </navigator>
+        </view>
+    </view>
+    <my-share></my-share>
+</view>

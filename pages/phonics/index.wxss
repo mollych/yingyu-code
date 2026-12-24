@@ -1,0 +1,273 @@
+page {
+    background: #e8f7fc;
+    color: #142d45;
+}
+
+.shelf {
+    min-height: 100vh;
+}
+
+.textbook-strip {
+    background: #6570ed;
+    padding: 20rpx 24rpx 26rpx;
+    text-align: center;
+}
+
+.textbook {
+    background: #088451;
+    border-radius: 10rpx;
+    color: #fff;
+    display: inline-block;
+    font-size: 28rpx;
+    font-weight: 700;
+    padding: 14rpx 42rpx;
+}
+
+.shelf-body {
+    box-sizing: border-box;
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 42rpx 32rpx 88rpx;
+}
+
+.kicker,.sample-kicker {
+    color: #466779;
+    font-size: 20rpx;
+    font-weight: 700;
+    letter-spacing: 3rpx;
+}
+
+.shelf-title {
+    font-size: 41rpx;
+    font-weight: 800;
+    margin-top: 7rpx;
+}
+
+.shelf-intro {
+    color: #486477;
+    font-size: 26rpx;
+    margin: 10rpx 0 28rpx;
+}
+
+.books {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 28rpx;
+}
+
+.book {
+    max-width: 160px;
+    text-align: center;
+    width: 218rpx;
+}
+
+.cover {
+    -webkit-align-items: center;
+    align-items: center;
+    border-radius: 17rpx;
+    box-shadow: 0 5rpx 12rpx rgba(32,62,94,.14);
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 292rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    max-height: 215px;
+    overflow: hidden;
+}
+
+.phonics-cover {
+    background: #fffdf7;
+    border-left: 7rpx solid #f7d2a9;
+    color: #c83b2f;
+}
+
+.imprint {
+    font-size: 17rpx;
+    font-weight: 700;
+    letter-spacing: 2rpx;
+    margin-bottom: 18rpx;
+}
+
+.cover-title,.sight-title {
+    font-size: 42rpx;
+    font-weight: 900;
+    line-height: 1.12;
+}
+
+.ink {
+    color: #243744;
+}
+
+.cover-line {
+    background: #cc4637;
+    height: 3rpx;
+    margin: 14rpx 0 10rpx;
+    width: 70%;
+}
+
+.families {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    width: 125rpx;
+}
+
+.families text {
+    background: #b6621b;
+    border-radius: 18rpx;
+    color: #fff;
+    font-size: 18rpx;
+    font-weight: 800;
+    margin: 4rpx 0;
+    min-width: 46rpx;
+    padding: 2rpx 0;
+}
+
+.families text:nth-child(2) {
+    background: #558445;
+}
+
+.families text:nth-child(3) {
+    background: #316a9f;
+}
+
+.families text:nth-child(4) {
+    background: #b84c49;
+}
+
+.sight-cover {
+    background: linear-gradient(162deg,#133b67,#164f83 63%,#197c91 0);
+    color: #fff;
+}
+
+.sight-cover .imprint {
+    color: #e2effb;
+}
+
+.sight-title {
+    font-family: Georgia,serif;
+    font-size: 47rpx;
+    line-height: 1;
+}
+
+.ribbon {
+    background: #c8eee1;
+    color: #154e5a;
+    font-size: 28rpx;
+    font-weight: 800;
+    margin-top: 18rpx;
+    padding: 5rpx 0;
+    width: 100%;
+}
+
+.cover-foot {
+    font-size: 14rpx;
+    margin-top: 10rpx;
+}
+
+.caption {
+    display: block;
+    font-size: 26rpx;
+    font-weight: 600;
+    margin-top: 12rpx;
+}
+
+.sample {
+    background: #fffaf0;
+    border: 1px solid #efe4cc;
+    border-radius: 22rpx;
+    box-sizing: border-box;
+    margin-top: 44rpx;
+    max-width: 450px;
+    padding: 26rpx 30rpx;
+}
+
+.sample-kicker {
+    color: #856432;
+    letter-spacing: 2rpx;
+}
+
+.sample-line {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-top: 7rpx;
+}
+
+.sample-title {
+    font-size: 32rpx;
+    font-weight: 700;
+}
+
+.ipa,.sample-words {
+    color: #64707a;
+    font-weight: 400;
+}
+
+.sample-words {
+    font-size: 25rpx;
+    margin-top: 3rpx;
+}
+
+.arrow {
+    color: #866a3e;
+    font-size: 38rpx;
+    line-height: 1;
+}
+
+.pressed {
+    opacity: .78;
+}
+
+@media (min-width:600px) {
+    .shelf-body {
+        padding: 32px 24px 60px;
+    }
+
+    .book {
+        width: 160px;
+    }
+
+    .cover {
+        height: 215px;
+    }
+
+    .cover-title,.sight-title {
+        font-size: 30px;
+    }
+
+    .cover-foot,.imprint {
+        font-size: 11px;
+    }
+
+    .caption,.ribbon {
+        font-size: 18px;
+    }
+
+    .kicker,.sample-kicker {
+        font-size: 12px;
+    }
+
+    .shelf-title {
+        font-size: 30px;
+    }
+
+    .sample-words,.shelf-intro,.textbook {
+        font-size: 17px;
+    }
+
+    .sample-title {
+        font-size: 21px;
+    }
+}

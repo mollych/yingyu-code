@@ -1,0 +1,72 @@
+<view class="panel {{mode==='page'?'in-sheet':''}}">
+    <view class="filters" wx:if="{{mode!=='channel'&&filters.length>1}}">
+        <button bindtap="filter" class="chip {{active===item.type?'selected':''}}" data-type="{{item.type}}" wx:for="{{filters}}" wx:key="type">{{item.name}}<text class="count">{{item.count}}</text>
+        </button>
+    </view>
+    <view class="topic-filters" wx:if="{{topicFilters.length}}">
+        <text class="caption">专题</text>
+        <scroll-view scrollX class="topic-scroll" showScrollbar="{{false}}">
+            <button bindtap="filterTopic" class="chip {{!activeTopic?'selected':''}}" data-topic="">全部</button>
+            <button bindtap="filterTopic" class="chip {{activeTopic===item.key?'selected':''}}" data-topic="{{item.key}}" wx:for="{{topicFilters}}" wx:key="key">{{item.title}}<text class="count">{{item.count}}</text>
+            </button>
+        </scroll-view>
+    </view>
+    <view class="card kind-{{card.type}}" wx:if="{{(!active||active===card.type)&&( !activeTopic||card.topics[activeTopic] )}}" wx:for="{{cards}}" wx:for-index="cardIndex" wx:for-item="card" wx:key="id">
+        <button ariaExpanded="{{card.open}}" bindtap="toggle" class="heading" data-card="{{cardIndex}}">
+            <view class="metadata">
+                <text class="kind">{{card.typeName}}</text>
+                <text class="category" wx:if="{{card.category}}">{{card.category}}</text>
+                <view ariaHidden="true" class="arrow {{card.open?'up':''}}"></view>
+            </view>
+            <text class="title">{{card.title}}</text>
+            <text class="summary" wx:if="{{card.summary}}">{{card.summary}}</text>
+        </button>
+        <view class="detail" wx:if="{{card.open}}">
+            <view class="pattern" wx:if="{{card.hasSlot||card.prefix||card.translation}}">
+                <text class="pattern-text">{{card.prefix}}<text class="blank" wx:if="{{card.hasSlot}}">{{card.replacements.length?card.replacements[card.selected].en:'___'}}</text>{{card.suffix}}</text>
+                <text class="translation" wx:if="{{card.translation}}">{{card.replacements.length?card.replacements[card.selected].translation:card.translation}}</text>
+                <view class="choices" wx:if="{{card.replacements.length>1}}">
+                    <text class="caption">换一换</text>
+                    <button bindtap="replace" class="choice {{card.selected===index?'chosen':''}}" data-card="{{cardIndex}}" data-option="{{index}}" wx:for="{{card.replacements}}" wx:key="en">{{item.zh||item.en}}</button>
+                </view>
+            </view>
+            <text class="copy" wx:for="{{card.explanation}}" wx:key="*this">{{item}}</text>
+            <text class="structure" wx:if="{{card.structure}}">{{card.structure}}</text>
+            <view class="rule" wx:for="{{card.rules}}" wx:key="*this">
+                <text class="dot">•</text>
+                <text>{{item}}</text>
+            </view>
+            <view class="comparison incorrect" wx:if="{{card.wrong}}">
+                <text class="sign">错误</text>
+                <text>{{card.wrong}}</text>
+            </view>
+            <view class="comparison correct" wx:if="{{card.correct}}">
+                <text class="sign">正确</text>
+                <text>{{card.correct}}</text>
+            </view>
+            <text class="copy" wx:if="{{card.reason}}">{{card.reason}}</text>
+            <view class="examples" wx:if="{{card.examples.length}}">
+                <view class="example" wx:for="{{card.examples}}" wx:key="en">
+                    <text class="english">{{item.en}}</text>
+                    <text class="translation" wx:if="{{item.zh}}">{{item.zh}}</text>
+                </view>
+            </view>
+            <view class="tip" wx:if="{{card.tip}}">
+                <text class="tip-label">记一记</text>{{card.tip}}</view>
+            <view class="sources" wx:if="{{card.sources.length}}">
+                <text class="caption" wx:if="{{mode==='unit'}}">回到课本</text>
+                <block wx:for="{{card.sources}}" wx:for-item="source" wx:key="pageId">
+                    <text class="source-note" wx:if="{{source.note}}">{{mode==='unit'&&source.label?'第 '+source.label+' 页 · ':''}}{{source.note}}</text>
+                    <button bindtap="source" class="page-link" data-page-id="{{source.pageId}}" wx:if="{{mode==='unit'&&!source.points.length}}">{{source.label?'第 '+source.label+' 页':'查看书页'}} ›</button>
+                    <block wx:for="{{source.points}}" wx:key="pointId">
+                        <button bindtap="source" class="listen" data-page-id="{{source.pageId}}" data-point-id="{{item.pointId}}" wx:if="{{mode==='page'}}">
+                            <text class="quote">{{item.english||(item.number?'第 '+item.number+' 句':'课本原句')}}</text>
+                            <text class="play">▷ 听原句</text>
+                        </button>
+                        <button bindtap="source" class="page-link" data-page-id="{{source.pageId}}" data-point-id="{{item.pointId}}" wx:else>{{source.label?'第 '+source.label+' 页':'课本'}}{{item.number?' · 第 '+item.number+' 句':'原句'}} ›</button>
+                    </block>
+                </block>
+            </view>
+        </view>
+    </view>
+</view>

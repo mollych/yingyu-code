@@ -1,0 +1,81 @@
+<page-meta pageStyle="{{guide?'overflow: hidden':''}}"></page-meta>
+<view class="resource-page">
+    <view class="sky">
+        <view class="page-inner">
+            <view class="intro">
+                <view class="intro-copy">
+                    <view class="intro-title">英语单词自然拼读</view>
+                    <view class="intro-subtitle">添加快捷方式，下次学习更方便</view>
+                </view>
+                <image ariaHidden="true" class="intro-art" mode="aspectFit" src="./icons/study.svg"></image>
+            </view>
+            <view class="shortcuts">
+                <button bindtap="openGuide" class="shortcut favorite" data-guide="favorite" hoverClass="pressed">
+                    <image ariaHidden="true" class="shortcut-icon" src="./icons/star.svg"></image>
+                    <text>{{added?'已加入我的小程序':'添加到我的小程序'}}</text>
+                </button>
+                <button bindtap="openGuide" class="shortcut desktop" data-guide="desktop" hoverClass="pressed">
+                    <image ariaHidden="true" class="shortcut-icon" src="./icons/desktop.svg"></image>
+                    <text>添加到桌面</text>
+                </button>
+            </view>
+        </view>
+    </view>
+    <view class="page-inner recommendations">
+        <view class="section-heading">
+            <text class="section-title">精选应用</text>
+            <button bindtap="openGuide" class="follow-account" data-guide="account" hoverClass="pressed">
+                <image ariaHidden="true" class="account-icon" src="./icons/account.svg"></image>
+                <text>关注公众号</text>
+            </button>
+        </view>
+        <block wx:if="{{status==='ready'}}">
+            <button ariaLabel="打开{{item.title}}，{{item.desc||''}}" bindtap="navigate" class="resource" data-index="{{index}}" hoverClass="pressed" wx:for="{{resources}}" wx:key="id">
+                <image ariaHidden="true" binderror="imageError" class="resource-icon" data-index="{{index}}" mode="aspectFill" src="{{item.icon}}" wx:if="{{item.icon}}"></image>
+                <text class="resource-icon initial" wx:else>{{item.initial}}</text>
+                <view class="resource-copy">
+                    <view class="resource-title">{{item.title}}</view>
+                    <view class="resource-desc" wx:if="{{item.desc}}">{{item.desc}}</view>
+                </view>
+                <text class="open">打开</text>
+            </button>
+        </block>
+        <view class="notice" role="status" wx:elif="{{status==='loading'}}">正在加载推荐应用…</view>
+        <view class="notice" wx:else>
+            <view>{{status==='error'?'暂时无法加载推荐应用':'暂无推荐应用'}}</view>
+            <button bindtap="loadResources" class="retry" hoverClass="pressed">重新加载</button>
+        </view>
+    </view>
+    <block wx:if="{{guide}}">
+        <view bindtap="closeGuide" class="backdrop"></view>
+        <view ariaRole="dialog" class="guide {{guide==='account'?'account-panel':''}}">
+            <block wx:if="{{guide==='account'}}">
+                <view class="guide-heading">关注公众号</view>
+                <view class="notice" wx:if="{{qrFailed}}">
+                    <view>二维码加载失败</view>
+                    <button bindtap="retryAccountQr" class="retry" hoverClass="pressed">重新加载</button>
+                </view>
+                <block wx:else>
+                    <image ariaLabel="公众号二维码，点击放大，长按识别" binderror="accountQrError" bindtap="previewAccount" class="account-qr" mode="aspectFit" showMenuByLongpress="{{true}}" src="{{accountQrUrl}}"></image>
+                    <view class="guide-note">长按识别二维码，点击「关注」</view>
+                </block>
+            </block>
+            <block wx:else>
+                <view class="guide-heading">
+                    <image ariaHidden="true" class="shortcut-icon" src="{{guide==='desktop'?'./icons/desktop.svg':'./icons/star.svg'}}"></image>
+                    <text>{{guide==='desktop'?'添加到桌面':added?'已添加到我的小程序':'添加到我的小程序'}}</text>
+                </view>
+                <block wx:if="{{guide==='desktop'||!added}}">
+                    <view class="step">
+                        <text class="number">1</text>点击右上角的「···」菜单</view>
+                    <view class="step">
+                        <text class="number">2</text>{{guide==='desktop'?'选择「添加到桌面」，按提示确认':'选择「添加到我的小程序」'}}</view>
+                </block>
+                <view class="guide-note" wx:if="{{guide==='desktop'}}">没有此选项？<button bindtap="openGuide" class="guide-link" data-guide="favorite" hoverClass="pressed">查看「我的小程序」用法</button>
+                </view>
+                <view class="guide-note" wx:else>下拉微信聊天列表，从「我的小程序」打开。</view>
+            </block>
+            <button bindtap="closeGuide" class="guide-done" hoverClass="pressed">知道了</button>
+        </view>
+    </block>
+</view>

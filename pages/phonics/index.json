@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "自然拼读",
+    "backgroundColor": "#e8f7fc",
+    "usingComponents": {
+        "my-share": "/components/my-share/index"
+    }
+}

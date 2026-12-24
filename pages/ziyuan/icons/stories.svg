@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1=".25" y1="0" x2=".75" y2="1">
+      <stop stop-color="#ffe4ed"/><stop offset="1" stop-color="#ffbfc9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <circle cx="32" cy="30" r="22" fill="#fff0db"/>
+  <path d="M22 28V53H42V28Z" fill="#ffd862"/>
+  <path d="M32 8V20" stroke="#8752a4" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 7Q36 5 42 9L32 14Z" fill="#ff5a74"/>
+  <path d="M21 28L32 14L43 28Z" fill="#ff6877" stroke="#ff6877" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M12 34H23V53H12ZM41 34H52V53H41Z" fill="#ff9e69"/>
+  <path d="M9 34L17 22L26 34ZM38 34L47 22L55 34Z" fill="#9069e6" stroke="#9069e6" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M27 53V45A5 5 0 0 1 37 45V53Z" fill="#95547b"/>
+  <path d="M17 40V43M47 40V43M32 32V34" stroke="#9d5267" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M9 54H55" stroke="#d76677" stroke-width="3" stroke-linecap="round"/>
+</svg>

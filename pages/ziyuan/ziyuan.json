@@ -1,0 +1,6 @@
+{
+    "navigationBarTitleText": "应用推荐",
+    "backgroundColor": "#f5f6fc",
+    "enablePullDownRefresh": false,
+    "usingComponents": {}
+}

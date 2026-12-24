@@ -1,0 +1,43 @@
+<view class="done" wx:if="{{loading}}">正在加载练习…</view>
+<view class="done" wx:elif="{{error}}">
+    <view class="summary">{{error}}</view>
+    <button bindtap="loadPractice" class="continue">重新加载</button>
+    <navigator openType="redirect" url="/pages-phonics/pages/course/catalog">返回课程目录</navigator>
+</view>
+<view class="practice" wx:elif="{{valid&&total&&!finished}}">
+    <view class="progress">
+        <text>{{stageLabel}} · {{mode==='sounds'?'音标练习':'拼写练习'}}</text>
+        <text>{{index+1}} / {{total}}</text>
+    </view>
+    <image binderror="imageError" class="visual" mode="aspectFit" src="{{current.image}}" wx:if="{{current.image}}"></image>
+    <view class="meaning">{{current.meaning}}</view>
+    <view class="given word" wx:if="{{mode==='sounds'}}">
+        <text class="{{item.active?'focus':''}}" wx:for="{{current.parts}}" wx:key="start">{{item.text}}</text>
+    </view>
+    <view class="given ipa" wx:else>/<text class="{{item.active?'focus':''}}" wx:for="{{current.ipaParts}}" wx:key="start">{{item.text}}</text>/</view>
+    <button ariaLabel="播放单词发音" bindtap="play" class="listen" wx:if="{{current.audio}}">{{playing>=0?'■':'▶'}}</button>
+    <view class="prompt" wx:else>本词暂无录音</view>
+    <view class="prompt">{{mode==='sounds'?'按顺序拼出音标':'按顺序拼出单词'}}</view>
+    <view class="slots">
+        <text wx:if="{{mode==='sounds'}}">/</text>
+        <text class="slot {{index===filled?'cursor':''}}" wx:for="{{slots}}" wx:key="id">{{item.text||'　'}}</text>
+        <text wx:if="{{mode==='sounds'}}">/</text>
+    </view>
+    <view class="choices">
+        <button bindtap="choose" class="choice" data-value="{{item}}" disabled="{{complete}}" wx:for="{{choices}}" wx:key="*this">{{item}}</button>
+    </view>
+    <view ariaLive="polite" class="message {{complete?'ok':''}}">{{message}}</view>
+    <button bindtap="next" class="continue" wx:if="{{complete}}">{{index+1===total?'完成练习':'下一个词'}}</button>
+</view>
+<view class="done" wx:elif="{{finished}}">
+    <view class="done-title">本轮练习已完成</view>
+    <view class="summary">你完成了{{stageLabel}}档 {{total}} 个单词的{{mode==='sounds'?'音标':'拼写'}}练习。</view>
+    <button bindtap="restart" class="continue">再练一轮</button>
+    <button bindtap="returnToLesson" class="back">返回本课例词</button>
+</view>
+<view class="done" wx:elif="{{valid}}">
+    <view class="summary">本课暂无{{stageLabel}}例词，可以返回选择其他学段。</view>
+    <button bindtap="returnToLesson" class="back">返回本课例词</button>
+</view>
+<view class="done" wx:else>未找到这节课。<navigator openType="redirect" url="/pages-phonics/pages/course/catalog">返回课程目录</navigator>
+</view>

@@ -1,0 +1,5 @@
+.open-shelf {
+    color: #315e8c;
+    padding: 32rpx;
+    text-align: center;
+}

@@ -1,0 +1,248 @@
+page {
+    background: linear-gradient(180deg,#fff7e6,#f1f8d8 34%,#e1f3cc);
+    background-attachment: fixed;
+    color: #2b3a24;
+    min-height: 100vh;
+}
+
+.knowledge-page {
+    box-sizing: border-box;
+    margin: 0 auto;
+    max-width: 760px;
+    padding: 0 14px calc(24px + env(safe-area-inset-bottom));
+}
+
+.knowledge-page button {
+    background: #fff;
+    border-radius: 12px;
+    color: #397b35;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 10px 14px;
+    width: auto;
+}
+
+.knowledge-page button::after {
+    border: 0;
+}
+
+.unit-heading {
+    -webkit-align-items: baseline;
+    align-items: baseline;
+    display: -webkit-flex;
+    display: flex;
+    gap: 12px;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 20px 2px 16px;
+}
+
+.unit-title {
+    font-size: 20px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.total {
+    color: #617555;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+    font-size: 13px;
+}
+
+.channels {
+    background: #fff7e6;
+    display: -webkit-flex;
+    display: flex;
+    gap: 5px;
+    margin: 0 -4px;
+    padding: 12px 0;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.channels .channel {
+    color: #59734a;
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 13px;
+    min-width: 0;
+    padding: 11px 0;
+    white-space: nowrap;
+}
+
+.channels .channel:last-child {
+    -webkit-flex: .78;
+    flex: .78;
+}
+
+.channels .active {
+    background: #397b35;
+    color: #fff;
+    font-weight: 600;
+}
+
+.directory-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.directory {
+    margin-top: 6px;
+}
+
+.group {
+    margin-top: 15px;
+}
+
+.group-title,.topic-line {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    gap: 8px;
+}
+
+.group-title {
+    margin-bottom: 8px;
+}
+
+.stars {
+    color: #a76811;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.group-count {
+    color: #65755a;
+    font-size: 12px;
+}
+
+.group-count:last-child {
+    margin-left: auto;
+}
+
+.topic-grid {
+    display: grid;
+    gap: 9px;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.topic-grid .topic-card {
+    border-radius: 14px;
+    padding: 13px 12px;
+    text-align: left;
+    width: 100%;
+}
+
+.topic-name {
+    color: #2b3a24;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.topic-count {
+    background: #edf7e6;
+    border-radius: 8px;
+    color: #397b35;
+    font-size: 11px;
+    margin-left: auto;
+    padding: 1px 6px;
+}
+
+.topic-count.empty {
+    background: #f2f4ee;
+    color: #6b7666;
+}
+
+.topic-description {
+    color: #637456;
+    display: block;
+    font-size: 13px;
+    line-height: 1.55;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.topic-heading {
+    margin-bottom: 14px;
+}
+
+.topic-heading .switch {
+    background: transparent;
+    font-size: 13px;
+    margin-left: auto;
+    padding: 9px 4px 9px 10px;
+}
+
+.state {
+    color: #5c7151;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 32px 16px;
+    text-align: center;
+}
+
+.state .retry {
+    margin: 12px auto 0;
+    width: 120px;
+}
+
+.pagination {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #5c7151;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 13px;
+    gap: 20px;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin: 18px 0 0;
+}
+
+.pagination button[disabled] {
+    background: #f2f6e9;
+    color: #8d9e80;
+}
+
+@media (max-width:359px) {
+    .channels .channel {
+        font-size: 12px;
+    }
+
+    .topic-grid .topic-card {
+        padding: 11px 9px;
+    }
+
+    .topic-name {
+        font-size: 14px;
+    }
+
+    .topic-count {
+        font-size: 10px;
+        padding: 1px 4px;
+    }
+}
+
+@media (min-width:700px) {
+    .knowledge-page {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .channels .channel {
+        font-size: 16px;
+    }
+
+    .topic-grid .topic-card {
+        padding: 18px;
+    }
+
+    .topic-description {
+        font-size: 15px;
+    }
+}

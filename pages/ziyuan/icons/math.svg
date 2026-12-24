@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1=".25" y1="0" x2=".75" y2="1">
+      <stop stop-color="#d7efff"/><stop offset="1" stop-color="#a7d9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <g transform="rotate(-11 32 32)">
+    <rect x="14" y="9" width="37" height="49" rx="9" fill="#3275d2"/>
+    <rect x="14" y="6" width="37" height="49" rx="9" fill="#519aff"/>
+    <rect x="18" y="11" width="29" height="14" rx="4" fill="#e7fffe"/>
+    <path d="M24 16L26 15V21M30 16Q30 14 33 15Q36 16 31 20L30 21H35M39 15H43L40 18Q45 17 43 20Q42 22 39 21" fill="none" stroke="#385898" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#f8fcff">
+      <rect x="19" y="29" width="7" height="8" rx="2.5"/><rect x="29" y="29" width="7" height="8" rx="2.5"/>
+      <rect x="19" y="41" width="7" height="8" rx="2.5"/><rect x="29" y="41" width="7" height="8" rx="2.5"/>
+    </g>
+    <rect x="39" y="29" width="8" height="20" rx="3" fill="#ffd253"/>
+    <path d="M41 39H45M43 37V41" stroke="#ab5e13" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <path d="M49 9H57M53 5V13" stroke="white" stroke-linecap="round" stroke-width="3"/>
+</svg>

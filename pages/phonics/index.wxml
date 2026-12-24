@@ -1,0 +1,47 @@
+<view class="shelf">
+    <view class="textbook-strip">
+        <navigator class="textbook" url="/pages-phonics/pages/phonics/list">打开同步教材拼读</navigator>
+    </view>
+    <view class="shelf-body">
+        <view class="kicker">PHONICS LIBRARY</view>
+        <view class="shelf-title">自然拼读</view>
+        <view class="shelf-intro">选一本开始，边听边拼，按发音记单词。</view>
+        <view class="books">
+            <navigator ariaLabel="自然拼读背单词，打开自然拼读课" class="book" hoverClass="pressed" url="/pages-phonics/pages/course/catalog">
+                <view class="cover phonics-cover">
+                    <text class="imprint">英语启蒙 · 拼读课</text>
+                    <text class="cover-title">自然拼读</text>
+                    <text class="cover-title ink">记单词</text>
+                    <view class="cover-line"></view>
+                    <view class="families">
+                        <text>at</text>
+                        <text>an</text>
+                        <text>ap</text>
+                        <text>ad</text>
+                    </view>
+                </view>
+                <text class="caption">自然拼读背单词</text>
+            </navigator>
+            <navigator class="book" hoverClass="pressed" url="/pages-phonics/pages/sight/list">
+                <view class="cover sight-cover">
+                    <text class="imprint">小学英语 · 分级读</text>
+                    <text class="sight-title">SIGHT</text>
+                    <text class="sight-title">WORDS</text>
+                    <view class="ribbon">小学高频词</view>
+                    <text class="cover-foot">this  ·  every  ·  different</text>
+                </view>
+                <text class="caption">小学高频词</text>
+            </navigator>
+        </view>
+        <navigator class="sample" hoverClass="pressed" url="/pages-phonics/pages/course/lesson?id=letters-a">
+            <view class="sample-kicker">第一课 · 试学</view>
+            <view class="sample-line">
+                <text class="sample-title">字母 a <text class="ipa">/æ/</text>
+                </text>
+                <text class="arrow">›</text>
+            </view>
+            <view class="sample-words">ax　·　add　·　apple</view>
+        </navigator>
+    </view>
+    <my-share></my-share>
+</view>

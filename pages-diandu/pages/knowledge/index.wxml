@@ -1,0 +1,51 @@
+<view class="knowledge-page">
+    <view class="unit-heading" wx:if="{{mode==='unit'}}">
+        <text class="unit-title">{{title||'本单元'}}</text>
+        <text class="total" wx:if="{{items.length}}">{{items.length}} 个知识点</text>
+    </view>
+    <view class="channels" wx:else>
+        <button bindtap="selectChannel" class="channel {{type===item.type?'active':''}}" data-type="{{item.type}}" wx:for="{{channels}}" wx:key="type">{{item.title}}</button>
+        <button bindtap="selectChannel" class="channel {{type===0?'active':''}}" data-type="0">专题</button>
+    </view>
+    <view class="directory" wx:if="{{type===0&&!topic&&groups.length}}">
+        <view class="directory-title">知识专题</view>
+        <view class="group" wx:for="{{groups}}" wx:for-item="group" wx:key="priority">
+            <view class="group-title">
+                <text class="group-count">学习优先级</text>
+                <text ariaLabel="{{group.priority}}星" class="stars">{{group.stars}}</text>
+                <text class="group-count">{{group.items.length}} 个专题</text>
+            </view>
+            <view class="topic-grid">
+                <button bindtap="selectTopic" class="topic-card" data-key="{{item.key}}" wx:for="{{group.items}}" wx:key="key">
+                    <view class="topic-line">
+                        <text class="topic-name">{{item.title}}</text>
+                        <text class="topic-count {{!item.count?'empty':''}}">{{item.count?item.count+' 条':'待更新'}}</text>
+                    </view>
+                    <text class="topic-description">{{item.description}}</text>
+                </button>
+            </view>
+        </view>
+    </view>
+    <view class="topic-heading" wx:elif="{{topic}}">
+        <view class="topic-line">
+            <text class="directory-title">{{topic.title}}</text>
+            <text ariaLabel="{{topic.priority}}星优先级" class="stars">{{topic.stars}}</text>
+            <button bindtap="selectChannel" class="switch" data-type="0">切换专题 ›</button>
+        </view>
+        <text class="topic-description">{{topic.description}}</text>
+    </view>
+    <knowledge-panel bind:source="onSource" items="{{items}}" mode="{{mode}}" wx:if="{{items.length}}"></knowledge-panel>
+    <view class="state" wx:if="{{loading}}">正在加载知识点…</view>
+    <view class="state" wx:elif="{{error}}">{{error}}<button bindtap="retry" class="retry">重新加载</button>
+    </view>
+    <view class="state" wx:elif="{{topic&&!items.length}}">
+        <text>这个专题还没有发布内容</text>
+        <button bindtap="selectChannel" class="retry" data-type="0">看看其他专题</button>
+    </view>
+    <view class="state" wx:elif="{{type&&!items.length}}">{{mode==='unit'?'这个单元的重点正在整理中':'这个频道的内容正在整理中'}}</view>
+    <view class="pagination" wx:if="{{mode==='channel'&&(page>1||hasMore)}}">
+        <button bindtap="turnPage" data-step="-1" disabled="{{page===1||loading}}">上一页</button>
+        <text>第 {{page}} 页</text>
+        <button bindtap="turnPage" data-step="1" disabled="{{!hasMore||loading}}">下一页</button>
+    </view>
+</view>
