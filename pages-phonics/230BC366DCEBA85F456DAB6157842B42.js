@@ -294,7 +294,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -309,7 +309,7 @@ __TENCENT_CHAOS_VM("QKACpgNo5gEC2gGoAcwCqgKgAu4CigKmASDiAQAMjtUbEjwsAhwIAAIWBAA+
         module = _module;
     }
 }, [ "word", "word_mp3", "sentence", "fileID", "sentence_mp3", "sentence_tr", "word_tr", "a", "and", "away", "big", "blue", "can", "come", "down", "find", "for", "funny", "go", "help", "here", "I", "in", "is", "it", "jump", "little", "look", "make", "me", "my", "not", "one", "play", "red", "run", "said", "see", "the", "three", "to", "two", "up", "we", "where", "yellow", "you", "all", "am", "are", "at", "ate", "be", "black", "brown", "but", "came", "did", "do", "eat", "four", "get", "good", "have", "he", "into", "like", "must", "new", "no", "now", "on", "our", "out", "please", "pretty", "ran", "ride", "saw", "say", "she", "so", "soon", "that", "there", "they", "this", "too", "under", "want", "was", "well", "went", "what", "white", "who", "will", "with", "yes", "after", "again", "an", "any", "ask", "as", "by", "could", "every", "fly", "from", "give", "going", "had", "has", "her", "him", "his", "how", "just", "know", "let", "live", "may", "of", "old", "once", "open", "over", "put", "round", "some", "stop", "take", "thank", "them", "then", "think", "walk", "were", "when", "always", "around", "because", "been", "before", "best", "both", "buy", "call", "cold", "does", "don`t", "fast", "first", "five", "found", "gave", "goes", "green", "it`s", "made", "many", "off", "or", "pull", "read", "right", "sing", "sit", "sleep", "tell", "their", "these", "those", "upon", "us", "use", "very", "wash", "which", "why", "wish", "work", "would", "write", "your", "about", "better", "bring", "carry", "clean", "cut", "done", "draw", "drink", "eight", "fall", "far", "full", "got", "grow", "hold", "hot", "hurt", "if", "keep", "kind", "laugh", "light", "long", "much", "myself", "never", "only", "own", "pick", "seven", "shall", "show", "six", "small", "start", "ten", "today", "together", "try", "warm", "module", "exports", "aljson", void 0, "getSightWord" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/sight-data.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

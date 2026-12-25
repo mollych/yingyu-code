@@ -425,7 +425,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -470,7 +470,7 @@ __TENCENT_CHAOS_VM("PiYIABQKHkQCYCgGRHYowiOkPhoQCh4SAmoYBhJmFhgGUhgCWBgAGBIC5AFy
         clearTimeout = _clearTimeout;
     }
 }, [ "length", "Math", "floor", "random", void 0, "slice", "min", .6, "require", "dyy", "syy", "qzfy", "qtfy", "Page", "group", "groupName", "cards", null, "targetWord", "roundIndex", "correctCount", "total", "combo", "stars", "phase", "feedback", "monsterMood", "revealText", "playing", "cardW", "cardH", "hudStars", "resultStars", "sparks", "confettis", "data", "yinbiaolist", "allList", "_gameSeq", "gameWords", "setData", "map", "onLoad", "player", "wx", "createInnerAudioContext", "onEnded", "onError", "_sfxCtx", "loop", "obeyMuteSwitch", "measureStage", "onReady", "clearTimers", "stop", "destroy", "onUnload", "createSelectorQuery", "select", "boundingClientRect", "width", "height", "round", .42, "max", .66, .2, .28, .16, "slots", "x", "y", "initCards", "exec", "id", "concat", "key", "src", "text", "colorIndex", "homeX", "homeY", "eaten", "shake", "pickNextTarget", "filter", "playSfx", "find", "_currentFailed", "playTarget", "audioPath", "play", "replayAudio", "detail", "source", "currentTarget", "dataset", "onCardChange", "findIndex", "left", "top", .3, .5, "right", "bottom", "snapBack", "handleCorrect", "handleWrong", "onCardDrop", "playFeedback", "autoNextTimer", "setTimeout", "wrongTimer", "restart", "navigateBack", "goback", "clearTimeout", "title", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-yinbiao/pages/yinbiaotingli/yinbiaotingli.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

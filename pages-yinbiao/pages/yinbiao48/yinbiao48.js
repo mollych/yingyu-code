@@ -390,7 +390,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -453,7 +453,7 @@ __TENCENT_CHAOS_VM("FDICUCQwMgA4JDBS+hcUcgJmFlRyEgKKAXLMGgBiUhZUclLYHGxyBAwUhgFy
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "createAudioSession", "yinbiaolist", "map", "text", "replace", "RegExp", "label", void 0, "Page", "currenttab", "currentyinbiao", "id", "yinbiaotab", "yinbiaosrcid", "continuous", "data", "_hidden", "onLoad", "onShow", "currentTarget", "dataset", "Object", "prototype", "hasOwnProperty", "call", "stopAudio", "setData", "yinbiaotabBar", "Number", "idx", "_gone", "playAudio", "audioPath", "src", "yinbiaoPlay", null, "_earTimer", "clearTimeout", "_session", "stop", "length", "wx", "audio", "obeyMuteSwitch", "markReady", "showToast", "title", "icon", "onEnded", "onError", "onPlay", "play", "setTimeout", "yinbiaoArrPlay", "navigateTo", "concat", "encodeURIComponent", "url", "openAnalysis", "goGame", "goMonster", "onHide", "onUnload", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-yinbiao/pages/yinbiao48/yinbiao48.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

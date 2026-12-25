@@ -405,7 +405,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -450,7 +450,7 @@ __TENCENT_CHAOS_VM("zgFUiAKGAUjqAVbyAgriA6IC2ALwArACHDT6F9gzHDCEGaAXYCIeEGYCFCo4
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "getSightWord", "createAudioController", "playAudio", "safeDestroy", "splitSentenceWithMask", "buildTargetSentence", "Page", "word", "word_mp3", "word_tr", "sentence_notes", "sentence_mp3", "sentence_tr", "reading", "earMode", "sentence_raw", "sentence_target", "followScores", null, "wordScore", "followPanelActive", "data", "decodeURIComponent", "sentence", "setData", "map", void 0, "push", "src", "forEach", "fileID", "earQueue", "earIndex", "onLoad", "player", "playEarNext", "length", "onReady", "stop", "onUnload", "currentTarget", "dataset", "Number", "playsound", "wx", "showToast", "title", "icon", "toggleEarMode", "onFollowPanelOpen", "onFollowPanelClose", "detail", "itemKey", "isNaN", "status", "result", "overall", "concat", "onFollowResult", "navigateTo", "encodeURIComponent", "url", "toPractice" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/sight/sight.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

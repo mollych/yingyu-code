@@ -391,7 +391,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -436,7 +436,7 @@ __TENCENT_CHAOS_VM("BDQuNEygAQZUvAGgAVSIBuo1HhQCMhwGFB4UAnwaHBQWHhocBBIuEjoQAqYB
         Number = _Number;
     }
 }, [ "require", "getLesson", "stages", "resolveStage", "rememberStage", "createPlayback", "Page", null, "lesson", "loading", "error", "stage", "stageLabel", "stageTabs", "playing", "all", "total", "pageIndex", "pageStart", "pageCount", "pageLabels", "data", "lessonId", "id", "ticket", "player", "wx", "Math", "floor", "showPage", "pageScrollTo", "scrollTop", "duration", "setData", void 0, "showToast", "title", "icon", "showStage", "onLoad", "retry", "mark", "wrap", "prev", "next", "words", "sources", "label", "sent", "counts", "abrupt", "map", "audio", "ceil", "length", "slice", "count", "Array", "from", "setNavigationBarTitle", "catch", "message", "stop", "find", "currentTarget", "dataset", "changeStage", "Number", "isInteger", "changePage", "previousPage", "nextPage", "detail", "value", "pickPage", "index", "navigateTo", "url", "openWord", "word", "ipa", "phonetic", "meaning", "image", "img", "sound", "getCourseCards", "play", "playWord", "playAll", "imageError", "onHide", "onUnload", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/course/lesson.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

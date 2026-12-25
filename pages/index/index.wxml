@@ -12,27 +12,15 @@
     </view>
     <view class="content">
         <view class="col home-primary-row">
-            <navigator class="item-a smb" style="background-color:#1CBBB4;" url="/pages-zimu/pages/index">
-                <image class="bg-image sm-bg" src="/static/images/sm.png"></image>
-                <view class="leftText">字母音标<text class="small-txt">（ 英语启蒙 ）</text>
-                </view>
-            </navigator>
-            <navigator class="item-a ymb" style="background-color:#62B6F5;" url="/pages-yinbiao/pages/yinbiao48/yinbiao48">
-                <image class="bg-image ym-bg" src="/static/images/ym.png"></image>
-                <view class="leftText">音标<text class="small-txt">（ 英语启蒙 ）</text>
-                </view>
-            </navigator>
-        </view>
-        <view class="col home-primary-row">
-            <navigator class="item-a ymb" style="background-color:#f58c62;" url="/word_card/pages/home/index">
-                <image class="bg-image ym-bg" src="/static/images/sd.png"></image>
-                <view class="leftText">启蒙单词<text class="small-txt">（ 启蒙高频词 ）</text>
-                </view>
-            </navigator>
             <navigator class="item-a smb" style="background-color:#7ebb1c;" url="/pages-phonics/pages/course/catalog">
                 <image class="bg-image sm-bg" src="/static/images/zt.png"></image>
                 <view class="leftText">
                     <text class="home-new-badge">新版</text>自然拼读<text class="small-txt">（ 英语启蒙 ）</text>
+                </view>
+            </navigator>
+            <navigator class="item-a ymb" style="background-color:#f58c62;" url="/word_card/pages/home/index">
+                <image class="bg-image ym-bg" src="/static/images/sd.png"></image>
+                <view class="leftText">入门单词<text class="small-txt">（ 启蒙高频词 ）</text>
                 </view>
             </navigator>
         </view>
@@ -49,11 +37,23 @@
                 </view>
             </navigator>
         </view>
-        <view class="col home-feature-row">
+        <view class="col home-primary-row">
+            <navigator class="item-a smb" style="background-color:#1CBBB4;" url="/pages-zimu/pages/index">
+                <image class="bg-image sm-bg" src="/static/images/sm.png"></image>
+                <view class="leftText">字母音标<text class="small-txt">（ 英语启蒙 ）</text>
+                </view>
+            </navigator>
+            <navigator class="item-a ymb" style="background-color:#62B6F5;" url="/pages-yinbiao/pages/yinbiao48/yinbiao48">
+                <image class="bg-image ym-bg" src="/static/images/ym.png"></image>
+                <view class="leftText">音标<text class="small-txt">（ 英语启蒙 ）</text>
+                </view>
+            </navigator>
+        </view>
+        <!-- <view class="col home-feature-row">
             <view ariaLabel="英语绘本" bindtap="openPictureBooks" class="item-b picture-book-link" role="button">
                 <view>英语绘本<text class="small-txt">每天读一本，积累英语语感</text>
                 </view>
             </view>
-        </view>
+        </view> -->
     </view>
 </view>

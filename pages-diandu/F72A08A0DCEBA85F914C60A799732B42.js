@@ -310,7 +310,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -343,7 +343,7 @@ __TENCENT_CHAOS_VM("MBwCShQqHEQUCkwCJk4qTEJITgQESNQN3gwKGgIGFCoaIBgUkAMiGBgEGLIM
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "concat", "url", "then", "code", null, "data", "Error", "message", void 0, "require", "request", "module", "exports", "getBooks", "encodeURIComponent", "getBook", "getPage", "getPageKnowledge", "getUnitKnowledge", "length", "getKnowledge", "getKnowledgeTopics", "getTopicKnowledge", "getPoint", "getRule" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/utils/api.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

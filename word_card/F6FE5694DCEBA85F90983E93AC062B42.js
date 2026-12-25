@@ -217,7 +217,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -232,7 +232,7 @@ __TENCENT_CHAOS_VM("JMwSAgAIzBIAzBIk3AwCAgzwFOgRAgS8ERC8EWS8EWAQvBFkvBFsELwRWrwR
         module = _module;
     }
 }, [ "module", "exports", "contentVersion", "word", "meaning", "picture", "sourceHash", "animals", "fruit-vegetables", "food-drinks", "colors-shapes", "numbers", "body", "family", "school", "clothes", "home", "toys-sports", "actions", "feelings", "weather-seasons", "nature", "transport", "places", "jobs", "time", "size-position", "themes", void 0 ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/data/theme-illustrations.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

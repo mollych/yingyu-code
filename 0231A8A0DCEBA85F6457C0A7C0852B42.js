@@ -419,7 +419,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -476,7 +476,7 @@ __TENCENT_CHAOS_VM("bGICVD4GYmxiAlhkPmIwAhhiiGwAUEJkPmJsUgJiKgZSckIqBmRCWhoYAGwc
         String = _String;
     }
 }, [ "require", "module", "exports", "difficultyKey", "scopeLabel", "key", "label", "symbol", "description", "returnLabel", "isLoading", "loadError", "words", "tiles", "matched", "unitTitle", "modeLabel", "difficulty", "difficultyName", "difficultyOptions", "difficultyMenuOpen", "phase", "totalPairs", "matchedPairs", "progressPercent", "round", "rounds", "rows", "hint", "soundEnabled", "data", "length", void 0, "options", "_version", "wx", "getStorageSync", "find", "setData", "source", "setNavigationBarTitle", "title", "audio", "createInnerAudioContext", "onError", "_hidden", "_gone", "showToast", "icon", "loadUnitWords", "onLoad", "mark", "wrap", "prev", "next", "_loadTicket", "loadWords", "sent", "abrupt", "restartGame", "catch", "message", "stop", null, "retry", "toggleDifficulty", "closeDifficulty", "currentTarget", "dataset", "level", "setStorageSync", "onSelectDifficulty", "clearPending", "game", "create", "Math", "random", "total", "slice", "mode", "filter", "kind", "map", "entry", "emptyMessage", "render", "clearTimeout", "_pairTimer", "_pending", "_first", "_locked", "x", "y", "floor", "layer", "index", "empty", "isBlocked", "blocked", "state", "long", "veryLong", "concat", "position", "Number", "canMatch", "playFeedback", "setTimeout", "queue", "removePair", "onTapCard", "String", "id", "sound", "src", "play", "readMatched", "toggleSound", "onShow", "apply", "onHide", "destroy", "onUnload", "noop", "navigateBack", "returnPath", "redirectTo", "url", "fail", "goBack", "sharePath", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/match-page.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

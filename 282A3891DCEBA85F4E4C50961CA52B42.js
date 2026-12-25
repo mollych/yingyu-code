@@ -420,7 +420,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -489,7 +489,7 @@ __TENCENT_CHAOS_VM("Dlw+XF5QJgIyRlgmDiYqJrwBJrgBJl4+JlYOTFAqAgoqACpqKiomTAwmRlgq
         JSON = _JSON;
     }
 }, [ "enc", "Utf8", "parse", "String", "trim", "RegExp", "test", "Error", "Base64", "sigBytes", "AES", "decrypt", "ciphertext", "iv", "mode", "CBC", "pad", "NoPadding", "padding", "words", void 0, "clamp", "toString", "match", "toLowerCase", "replace", "slice", "Object", "assign", "statusCode", "data", "require", "module", "exports", "length", "Promise", "getApp", "globalData", "url", "ApiUrl", "LegacyApiUrl", "token", "wx", "getStorageSync", "contentType", "Content-Type", "header", "keys", "find", "AppId", "getAccountInfoSync", "miniProgram", "appId", "AppVersion", "appVersion", "needToken", "Authorization", "concat", "AppToken", "request", "method", "timeout", "dataType", "userInfo", null, "userId", "openid", "forEach", "removeStorageSync", "toUpperCase", "JSON", "message", "msg", "success", "fail", "complete", "then", "decryptData", "normalizeRequestUrl" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/request.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

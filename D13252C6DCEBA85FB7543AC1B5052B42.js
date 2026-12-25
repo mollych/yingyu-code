@@ -410,7 +410,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -467,7 +467,7 @@ __TENCENT_CHAOS_VM("CjKmKJ4XDBoIACwEAAwoLAAmLABSICAUJiAaUiBSJhgeAl5kEgJeLhoeKgJg
         setTimeout = _setTimeout;
     }
 }, [ "require", "getPool", "createRounds", "groupNames", "decodeId", "classroomUrl", "createPlayer", "module", "exports", "kind", "group", "title", "roundIndex", "total", "percent", "choices", "answer", "selected", "wrong", "answered", "done", "correct", "playing", "hint", "data", "length", void 0, "_visible", "_pool", "_focus", "focus", "_player", "wx", "setData", "concat", "restart", "redirectTo", "url", "onLoad", "cancelAdvance", "stop", "stopFeedback", "_rounds", "Math", "random", "showRound", "map", "label", "replace", "RegExp", "target", "id", "round", "replay", "play", "audio", "currentTarget", "dataset", "some", "playFeedback", "scheduleAdvance", "Set", "choose", "clearTimeout", "_advanceTimer", null, "setTimeout", "next", "navigateBack", "fail", "goList", "onShow", "onHide", "onUnload", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/classroom-practice.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

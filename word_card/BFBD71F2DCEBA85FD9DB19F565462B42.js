@@ -325,7 +325,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -358,7 +358,7 @@ __TENCENT_CHAOS_VM("ChQeABISAgJGFBIqEkZEOhASMhAyrATaBBASLB40AipAMjQywgEy3AEy0gE0
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "contentVersion", "themes", "phonicsWordId", "word", "meaning", "picture", void 0, "require", "module", "exports", "GROUP_SIZE", "getThemes", "findIndex", "id", "Math", "max", "length", "tone", "concat", "icon", "basicLabel", "extensionLabel", "appearance", "media", "source", "bookId", "groupId", "sound", "imageFailed", "decorate", "localPicture", "resumeKey", "getTheme", "includes", "encodeURIComponent", "practiceUrl" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/utils/theme-atlas.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

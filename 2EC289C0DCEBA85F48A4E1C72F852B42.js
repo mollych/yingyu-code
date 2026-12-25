@@ -393,7 +393,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -486,7 +486,7 @@ __TENCENT_CHAOS_VM("TkoctB9QhAECSiKEAaYfOAAkpAoASiIAJDgEIhwk1iQEShIAJFYkAjIkACRS
         Number = _Number;
     }
 }, [ "Array", "isArray", "map", "Object", "keys", "sort", void 0, "String", "getApp", "globalData", "ApiUrl", "trim", "replace", "RegExp", "toLowerCase", "test", "concat", "length", "url", "data", "then", "code", null, "Error", "message", "require", "request", "Map", "module", "exports", "apiPrefix", "version", "getCourseCatalog", "encodeURIComponent", "stage", "getCourseLesson", "letter", "getLetterExamples", "ipa", "page", "level", "getSoundExamples", "getSeries", "getBooks", "getUnits", "page_size", "getWords", "getCards", "Date", "now", "s", "value", "expiresAt", "delete", "n", "done", "f", "e", "JSON", "stringify", "get", "Promise", "resolve", "parse", "json", "word_id", "Number", "set", "getWord" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/phonics-api.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

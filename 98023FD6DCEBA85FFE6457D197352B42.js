@@ -395,7 +395,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -482,7 +482,7 @@ __TENCENT_CHAOS_VM("Cio6ThICpgFsUAKmAXg0UFx4kizKH0BuADpOPm5cTjOoSSoeFgBsFAIQQDoU
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "mark", "wrap", "prev", "next", "getSeries", "abrupt", "sent", "map", "series_id", "id", "title", "book_level", "_stageTag", void 0, "stop", "apply", "getBooks", "book_id", "version", "cover_url", "thumbnail", "Error", "getUnits", "group_id", "status", "find", "Number", "Set", "getCards", "vocabulary", "total", "items", "length", "push", "words", "s", "value", "has", "word_id", "add", "n", "done", "f", "e", "unit_id", "word_cnt", "filter", "has_phonics", "match_scope", "variants", "unavailable_count", "concat", "get", "Date", "now", "time", "set", "delete", "keys", "size", "catch", null, "wx", "getStorageSync", "seriesByStage", "includes", "stage", "setStorageSync", "RegExp", "test", "String", 4294967295, "word", "display_phonetic", "phonetic", "meanings", "join", "meaning", "audio", "url", "sound", "images", "img", "segments", "has_segments", "Array", "isArray", "examples", "examples_prepared", "slice", "Math", "floor", "random", "require", "Map", "module", "exports", "getCatalog", "getBook", "getUnit", "getFavorites", "some", "toggleFavorite", "startsWith", "trim", "question", "v", "choices", "sound_word", "buildQuestions", "validID", "toCard", "getSelection", "saveSelection", "series_title", "getSelectedBook", "saveSelectedBook", "encodeURIComponent", "bookUrl" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/lesson-data.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

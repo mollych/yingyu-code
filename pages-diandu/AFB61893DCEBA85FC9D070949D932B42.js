@@ -296,7 +296,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -335,7 +335,7 @@ __TENCENT_CHAOS_VM("ChQwMBQkLgISNiguJi4AJiYMQCI2KC4mHiYSAC4mFEIaIi5EGswBwAFGMAgA
         RegExp = _RegExp;
     }
 }, [ "Number", "isSafeInteger", "String", "RegExp", "test", "length", void 0, "MD5", "toString", "slice", "require", "module", "exports", "migrateID", "recordingID" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/utils/id.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

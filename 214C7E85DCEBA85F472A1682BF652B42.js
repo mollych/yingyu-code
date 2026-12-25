@@ -440,7 +440,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -503,7 +503,7 @@ __TENCENT_CHAOS_VM("FCAIABwIAloUAC4iBAAkCl4qAjoeICpmKh4chgEUACoqFAB6Hip6Fh5UFpwr
         Boolean = _Boolean;
     }
 }, [ "length", void 0, "Math", "random", "slice", "floor", "String", "replace", "RegExp", "split", "trim", "Set", "filter", "word", "toLowerCase", "meaning", "id", "has", "add", "map", "shortMeaning", "key", "kind", "label", "pair", "entry", "abs", "x", "y", "tiles", "mode", "some", "layer", "require", "module", "exports", "includes", "Object", "assign", "round", "rounds", "total", "queue", "matched", "serial", .5, "push", "Map", "reduce", null, "forEach", "get", "set", "boardRows", "ceil", "flatMap", "create", "canMatch", "shift", "concat", "Boolean", "splice", "removePair", "prepare", "isBlocked" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/match-engine.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

@@ -386,7 +386,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -425,7 +425,7 @@ __TENCENT_CHAOS_VM("UBAwKBAQEFowECYwGCbSG74KLhqmDI4NJhggAAQeAkgaGB4EHgIcGBoeLB4Y
         Array = _Array;
     }
 }, [ "destroy", void 0, "createInnerAudioContext", "onCanplay", "audio", "markReady", "stop", null, "length", "Math", "random", "Object", "prototype", "hasOwnProperty", "call", "obeyMuteSwitch", "volume", .6, "onEnded", "onError", "src", "floor", "play", "require", "map", "concat", "correct", "wrong", "module", "exports", "createAudioSession", "createFeedbackPlayer", "_feedbackHidden", "_feedbackDisposed", "playFeedback", "_answerFeedbackPlayer", "stopFeedback", "Array", "onShow", "apply", "onHide", "onUnload", "withFeedback" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/feedback-audio.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

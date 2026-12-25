@@ -339,7 +339,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -378,7 +378,7 @@ __TENCENT_CHAOS_VM("HC4CFEgGLhwuAhI8SC4cLgJYSDwuIgIYLooIAi4kSDwuBE4kDk7EMa4HDiS2
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "Page", "themeId", "themeError", "title", "stage", "basicCount", "extensionCount", "playingId", "words", "data", "length", void 0, "theme", "getTheme", "setData", "appearance", "filter", "audio", "wx", "createInnerAudioContext", "onEnded", "releaseRecording", "_gone", "onError", "_hidden", "invalidateAudio", "src", "stopAudio", "showToast", "icon", "loadTheme", "redirectTo", "url", "onLoad", "stopPreload", "getWords", "map", "decorate", "startPreload", "_preload", "preload", "cancel", null, "find", "phonicsWordId", "Number", "currentTarget", "dataset", "wordId", "wordAudio", "sound", "_playingSource", "retainAudio", "play", "playWord", "stop", "releaseAudio", "imageFailed", "imageError", "retryImage", "onShow", "onHide", "destroy", "onUnload", "includes", "selectStage", "practiceUrl", "mode", "navigateTo", "startPractice", "some", "concat", "encodeURIComponent", "goCard", "stopPullDownRefresh", "onPullDownRefresh" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/pages/list/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

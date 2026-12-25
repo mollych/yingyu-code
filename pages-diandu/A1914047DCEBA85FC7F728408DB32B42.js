@@ -379,7 +379,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -436,7 +436,7 @@ __TENCENT_CHAOS_VM("PCwWLMztAiyOvwQELmosEuhORhwIABIIAhAEAEQaEAAWGhJgFpifAbgmRBYC
         Number = _Number;
     }
 }, [ "String", "replace", "RegExp", void 0, "Set", "filter", "title", "target", "english", "chinese", "ipa", "rule_id", "join", "has", "add", "map", "key", "includes", "type", "items", "toLowerCase", "examples", "phrases", "entries", "value", "push", "id", "example_en", "example_zh", "some", "s", "n", "done", "f", "e", "ipa_uk", "ipa_us", "Boolean", "word", "length", "unshift", "note", "startsWith", "source_empty", "source_missing", "source_removed", "index_only", "audios", "find", "url", "language", "purpose", null, "require", "rewrite_or_example", "grammar_points", "mistake_warning", "key_points", "summary", "translation", "meaning", "test_points", "grade_wrong", "word_confuse", "sentence", "study_card", "study_clauses", "study_phrases", "sentence_pronunciation", "word_syllable", "word_phonics", "word_pronunciation", "trunk", "components", "tense_voice", "sentence_type", "sentence_class", "sentence_type_reason", "voice", "phonics", "collocations", "confuse", "word_collocations", "word_phrases", "word_exam", "word_learn", "word_test_points", "word_grade_wrong", "NOUN", "PROPN", "VERB", "AUX", "ADJ", "ADV", "PRON", "DET", "ADP", "CCONJ", "SCONJ", "CONJ", "NUM", "PART", "INTJ", "PUNCT", "X", "subject", "predicate", "object", "adverbial", "attributive", "complement", "predicative", "head", "w", "src", "grade", "pos", "role", "usage", "example", "en", "zh", "module", "exports", "Math", "min", "max", "Number", "toFixed", "points", "coordinate_unit", "width", "height", "x", "y", "h", "trim", "number", "test", "canFollow", "hasAudio", "hasChineseAudio", "visible", "concat", "style", "status", "emptyText", "normalizePage", "pickAudio", "words", "index", "toUpperCase", "priority", "sort", "explanations", "word_id", "new", "learned", "learn_grade", "pos_code", "tags", "audio", "notes", "sections", "pronunciationRules", "sentencePronunciation", "buildDetails", "statusText", "semester", "version", "bookName", "floor", "fitPaper" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/utils/reader-model.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

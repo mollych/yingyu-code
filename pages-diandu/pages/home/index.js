@@ -407,7 +407,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -446,7 +446,7 @@ __TENCENT_CHAOS_VM("EkgCLjZwSEg2HCIANkw2MAAoAjACODYoaEg4MkjGB/wQTDgwACgCNExIIgA2
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "bookName", "getProgress", "channels", "Page", "loading", "error", "series", "selected", "books", "progress", "coverErrors", "data", "load", void 0, "onLoad", "setData", "onShow", "mark", "wrap", "prev", "next", "getBooks", "sent", "_gone", "abrupt", "_books", "map", "name", "Set", "find", "id", "bookId", "filter", "catch", "message", "finish", "stop", null, "currentTarget", "dataset", "selectSeries", "wx", "navigateTo", "concat", "encodeURIComponent", "url", "openBook", "type", "openChannel", "openTopics", "resume", "coverError", "onUnload", "title", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/pages/home/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

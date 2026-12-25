@@ -390,7 +390,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -423,7 +423,7 @@ __TENCENT_CHAOS_VM("AhIAOAACNgBQAAJIABgAAh4AGgACPgAkAAImABAADso3KAzoDjIWCAAiIAAy
         wx = _wx;
     }
 }, [ "require", "lettersFor", "correctSequence", "shuffled", "getFavorites", "toggleFavorite", "recordStudy", "getWordProgress", "Page", "loading", "error", null, "detail", "letters", "currentStep", "steps", "activePosition", "playing", "options", "selected", "isFavorite", "masteryText", "canBlend", "imageVisible", "data", "fromLesson", "from", "_ticket", "_hidden", "_routeValid", "wordID", "Number", "id", "context", "book_id", "group_id", void 0, "validID", "setData", "player", "wx", "createInnerAudioContext", "autoplay", "onEnded", "playNext", "onError", "stopAudio", "showToast", "title", "icon", "loadWord", "onLoad", "isInteger", 4294967295, "mark", "wrap", "prev", "next", "abrupt", "getWord", "sent", "segments", "map", "used", "some", "word_id", "audio", "length", "every", "_recorded", "concat", "count", "catch", "message", "stop", "onShow", "onHide", "destroy", "onUnload", "queue", "slice", "startQueue", "shift", "position", "src", "url", "play", "currentTarget", "dataset", "index", "playWord", "find", "playSegment", "push", "playBlend", "changeStep", "current", "onSwiperChange", "selectSegment", "filter", "removeSegment", "resetExercise", "playFeedback", "checkSpelling", "toCard", "hideImage", "navigateTo", "goList", "shareQuery", "word", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/phonics/phonics.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

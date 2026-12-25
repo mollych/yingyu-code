@@ -450,7 +450,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -543,7 +543,7 @@ __TENCENT_CHAOS_VM("ACb2QqA3GlQIABIEABoaBAJABAQaJAQGFAQIcCwECmzKFho2EgBMApoBGDw2
         setTimeout = _setTimeout;
     }
 }, [ "String", "replace", "RegExp", "toLowerCase", "trim", void 0, "split", "filter", "Boolean", "length", "Array", "fill", "Math", "max", "call", "Promise", "wx", "getSetting", "authSetting", "authorize", "scope", "success", "showModal", "title", "content", "confirmText", "confirm", "openSetting", "Error", "fail", "require", null, "module", "exports", "buildTargetSentence", "targetSentence", "recognizedText", "targetWord", "overall", "level", "coverage", "order", "target", "char", "dims", "expectedText", "reduce", "forEach", "includes", "min", .55, .35, .1, .45, .25, .2, .8, "round", "scoreSpeech", "clearTimeout", "requirePlugin", "getRecordRecognitionManager", "Number", "duration", "lang", "then", "onStart", "result", "onStop", "text", "raw", "onError", "retcode", "concat", "msg", "setTimeout", "stop", "start", "message", "readOnce", "isReady", "createSpeechRecognizer", "ensureRecordAuth" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/speech-score.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

@@ -295,7 +295,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -340,7 +340,7 @@ __TENCENT_CHAOS_VM("JCIKSBQYAjZEHEAcpgEc0gEczgFAHNABHOgBHEBAHK4BHN4BHOQBQBzIARxA
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "aljson", "Page", "levels", "type", "dataList", "data", "selectLevel", "Number", void 0, "onLoad", "detail", "value", "changeLevel", "Object", "keys", "setData", "slice", "currentTarget", "dataset", "word", "wx", "navigateTo", "concat", "encodeURIComponent", "url", "handleItemClick", "title", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/sight/list.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

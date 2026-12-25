@@ -319,7 +319,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -352,7 +352,7 @@ __TENCENT_CHAOS_VM("LBIIAAgQAioWEhBAEBY0ECwWCAAIEAIgGBYQNBgsEggACBgCKhYSGDQWFiRM
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "Page", "themes", "featuredThemes", "themeGroups", "data", "getThemes", "map", "length", "tone", "concat", "id", "icon", "getWords", "stage", "slice", "word", void 0, "join", "preview", "filter", "recommended", "forEach", "find", "title", "group", "push", "setData", "onLoad", "currentTarget", "dataset", "theme", "getTheme", "wx", "navigateTo", "encodeURIComponent", "url", "goTheme", "stopPullDownRefresh", "onPullDownRefresh", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/pages/home/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

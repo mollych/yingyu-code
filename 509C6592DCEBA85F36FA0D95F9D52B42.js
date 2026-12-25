@@ -392,7 +392,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -443,7 +443,7 @@ __TENCENT_CHAOS_VM("ZK4BBlrGAa4BWvoGlAFqLqYB1DcGJgJKjgEeJiQmUCbkASbKASboAVAm6gEm
         Array = _Array;
     }
 }, [ "source_type", "RegExp", "test", "reader_url", void 0, "require", "exampleAudioContext", "_exampleWx", "createInnerAudioContext", "_exampleRange", "seekPending", "start", "seek", "onCanplay", "onPlay", "onTimeUpdate", "end", "currentTime", "stopExampleAudio", "onEnded", "onError", "_gone", "_hidden", "showToast", "title", "icon", "ensureExampleAudio", "_exampleRequest", null, "stop", "data", "playingExampleId", "setData", "mark", "wrap", "prev", "next", "abrupt", "examples", "Number", "currentTarget", "dataset", "index", "audio_url", "point_id", "_exampleApp", "ensurePermissionConfig", "catch", "globalData", "isAuto", "includes", "permissionConfigStatus", "stopAutoPlay", "Math", "max", "start_time", "end_time", "startTime", "src", "play", "playExample", "module", "exports", "String", "trim", "replace", "Array", "isArray", "filter", "english", "map", "concat", "length", "push", "slice", "text", "highlight", "exec", "parts", "decorateExamples", "exampleMethods" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/textbook-examples.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

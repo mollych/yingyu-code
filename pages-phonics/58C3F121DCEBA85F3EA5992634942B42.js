@@ -284,7 +284,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -311,7 +311,7 @@ __TENCENT_CHAOS_VM("QhIALuIJAiICHhocCAAaGggCEhIEAB4SABgeGhoeAggoFhweQB4YFgIeEjQq
         Math = _Math;
     }
 }, [ "module", "exports", "segments", "find", "position", void 0, "Array", "from", "word", "map", "text", "index", "spans", "some", "start", "end", "active", "silent_spans", "silent", "lettersFor", "length", "every", "correctSequence", "slice", "Math", "floor", "random", "shuffled" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/word-model.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

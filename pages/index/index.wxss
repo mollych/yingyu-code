@@ -47,7 +47,7 @@
 
 .content .bg-image {
     bottom: 0;
-    opacity: .18;
+    opacity: 0;
     right: 0;
 }
 

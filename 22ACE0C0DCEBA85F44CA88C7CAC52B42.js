@@ -402,7 +402,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -465,7 +465,7 @@ __TENCENT_CHAOS_VM("EhACWhAAEBIiArgCLBAiYiJoHgK6ARwUABIaArYCGBwaPBouABISAjwgGhIS
         Set = _Set;
     }
 }, [ "require", "buildBlocks", "shuffle", "dropTarget", "module", "exports", "difficulty", "difficultyMenuOpen", "returnLabel", "options", "isLoading", "loadError", "list", null, "item", "curIdx", "unitTitle", "blocks", "slots", "progress", "completed", "allDone", "done", "wordLoading", "wordError", "dragging", "hoverGroup", "returning", "hint", "imageError", "data", "setData", void 0, "toggleDifficulty", "closeDifficulty", "currentTarget", "dataset", "level", "includes", "replay", "selectDifficulty", "length", "_ticket", "_dragVersion", "source", "wx", "setNavigationBarTitle", "title", "audio", "createInnerAudioContext", "obeyMuteSwitch", "onError", "_hidden", "_gone", "_tapNext", "stopSound", "_drag", "showToast", "icon", "loadUnit", "onLoad", "mark", "wrap", "prev", "next", "loadWords", "sent", "abrupt", "unitTitleInNavigation", "words", "filter", "word", "meaning", "emptyMessage", "prepareData", "catch", "message", "stop", "retry", "map", "id", "active", "updateProgress", "cancelDrag", "stopFeedback", "loadDetail", "word_id", "String", "Error", "segments", "display_phonetic", "phonetic", "find", "url", "sound", "retryWord", "_soundVersion", "_soundActive", "_afterSound", "_soundEnded", "offEnded", "loop", "onEnded", "src", "play", "playSound", "changedTouches", "touches", "Array", "from", "identifier", "clientX", "x", "clientY", "y", "point", "placed", "block", "origin", "rects", "createSelectorQuery", "in", "selectAll", "boundingClientRect", "select", "exec", "left", "width", "top", "height", "startDrag", "dragging.x", "dragging.y", "moveDrag", "nextTick", "returning.x", "returning.y", "_returnTimer", "setTimeout", "group", "every", "slice", "push", "playWord", "endDrag", "clearTimeout", "fixed", "Set", "indexOf", "playPlaced", "restart", "previous", "nextOne", "imageFailed", "navigateBack", "returnPath", "redirectTo", "fail", "goBack", "onShow", "onHide", "destroy", "onUnload", "sharePath", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/spelling-page.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

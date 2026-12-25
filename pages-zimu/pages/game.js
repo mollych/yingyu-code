@@ -413,7 +413,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -476,7 +476,7 @@ __TENCENT_CHAOS_VM("RFgChgFQAB5QClAeBlgeQB4CZFgGHiYeRGoCJEQCGERSHmoYPlBYBh5IVFAa
         Number = _Number;
     }
 }, [ "require", "createLetterPlayer", "createFeedbackPlayer", "Page", "mode", "title", "subtitle", "color", "bg", "completed", "total", "percent", "done", "started", "paused", "hint", "feedbackKind", "audioError", "loading", "canvasError", "canvasHeight", "canvasWidth", "pageBottomPadding", "soundPlaying", "demonstrating", "resultTitle", "resultSubtitle", "resultCount", "resultUnit", "resultDuration", "nextTitle", "data", "length", void 0, "GAMES", "find", "id", "_player", "wx", "_feedbackPlayer", "_visible", "_timers", "Set", "_mode", "_elapsed", "_game", "createGame", "getWindowInfo", "getSystemInfoSync", "viewportLayout", "setData", "width", "height", "bottomPadding", "setNavigationBarTitle", "showShareMenu", "menus", "setHint", "sync", "onLoad", "initCanvas", "onReady", "_suspended", "invalidate", "onShow", "pauseClock", "_canvasTicket", "_needsResize", "stopAnimation", "clearTimers", "stop", "_effects", "_locked", "trace", "endTrace", "_touch", null, "_traceAttempt", "selected", "awaiting", "nextRound", "finish", "onHide", "_destroyed", "_canvas", "onUnload", "onResize", "createSelectorQuery", "select", "fields", "node", "size", "exec", "Math", "min", "pixelRatio", "heightFor", "WIDTH", "round", "_ctx", "getContext", "scale", "_viewWidth", "_hits", "animate", "canAnimate", "_frame", "drawFrame", "Date", "now", "_animationEpoch", "burst", "time", "feedback", "good", "_dirty", "_lastDraw", "requestAnimationFrame", "render", "cancelAnimationFrame", "setTimeout", "delete", "add", "later", "forEach", "clearTimeout", "clear", "_activeSince", "replaySound", "start", "target", "play", "end", "error", "listen", "match", "order", "touches", "changedTouches", "x", "y", "point", "canTouch", "hitTest", "cancelConnection", "choose", "value", "from", "connection", "stroke", "wrong", "tracePoint", "traceCoordinates", "touchStart", "correct", "touchMove", "hypot", "toUpperCase", "concat", "kind", "ids", "pop", "radius", "selectSeat", "touchEnd", "touchCancel", "max", "_rewarded", "read", "wins", "Number", "save", "floor", "findIndex", "restart", "createTrace", "clearTrace", "demo", "strokes", "DEMO_STROKE_MS", "demonstrate", "navigateBack", "delta", "redirectTo", "url", "fail", "backToGarden", "nextGame", "shareTitle", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/pages/game.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

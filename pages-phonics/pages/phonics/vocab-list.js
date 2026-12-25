@@ -346,7 +346,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -391,7 +391,7 @@ __TENCENT_CHAOS_VM("IhgCNBgAGD4CNh4uGD4+EgI4Mj4SJDouGD5CTEIgGCQuJggmTCbEASbeAQgm
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "getFavorites", "getWordProgress", "getFavoriteWords", "Page", "favoriteWords", "legacyWords", "data", "map", "word_id", "concat", "count", "lastStudied", "note", void 0, "setData", "Array", "isArray", "filter", "onShow", "Number", "currentTarget", "dataset", "index", "book_id", "group_id", "wx", "navigateTo", "url", "navigateToWord", "encodeURIComponent", "word", "chooseLegacy", "title", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/phonics/vocab-list.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

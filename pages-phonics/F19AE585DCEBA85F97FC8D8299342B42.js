@@ -405,7 +405,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -498,7 +498,7 @@ __TENCENT_CHAOS_VM("WCTsMaQGODgCBEQWAgZKJhYwOkpMJjhKLEoAODpKOIYt4B84ZDgAWGTkFYgG
         RegExp = _RegExp;
     }
 }, [ "mark", "wrap", "prev", "next", "Promise", "setTimeout", "Error", void 0, "race", "resolve", "then", "abrupt", "sent", "clearTimeout", "finish", "stop", null, "apply", "delete", "set", "size", "keys", "value", "wx", "getStorageSync", "Array", "isArray", "filter", "key", "startsWith", "Number", "isFinite", "get", "JSON", "parse", "checkedAt", "data", "version", "findIndex", "length", "push", "splice", "setStorageSync", "require", "Map", "module", "exports", "Date", "now", "has", "unchanged", "stringify", "match", "RegExp", "reduce", "endsWith", "Math", "max", "removeStorageSync", "concat", "load" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/course-cache.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

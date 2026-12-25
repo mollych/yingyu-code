@@ -1,20 +1,92 @@
 {
-  "description": "反编译还原项目 - 英语单词自然拼读",
+  "description": "英语自然拼读",
   "packOptions": {
-    "ignore": []
+    "ignore": [
+      {
+        "value": "node_modules",
+        "type": "folder"
+      },
+      {
+        "value": ".git",
+        "type": "folder"
+      },
+      {
+        "value": ".map",
+        "type": "suffix"
+      },
+      {
+        "value": ".md",
+        "type": "suffix"
+      },
+      {
+        "value": "appservice.app.js",
+        "type": "file"
+      },
+      {
+        "value": "webview.app.js",
+        "type": "file"
+      },
+      {
+        "value": "common.app.js",
+        "type": "file"
+      },
+      {
+        "value": "code_obfuscation_config.json",
+        "type": "file"
+      },
+      {
+        "value": "package.json",
+        "type": "file"
+      },
+      {
+        "value": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "value": "project.private.config.json",
+        "type": "file"
+      },
+      {
+        "value": "chunk_*.appservice.js",
+        "type": "glob"
+      },
+      {
+        "value": "chunk_*.webview.js",
+        "type": "glob"
+      }
+    ],
+    "include": []
   },
   "setting": {
     "urlCheck": false,
-    "es6": true,
-    "enhance": true,
+    "es6": false,
+    "enhance": false,
     "postcss": true,
-    "minified": true,
-    "ignoreDevUnusedFiles": false
+    "minified": false,
+    "ignoreDevUnusedFiles": false,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "useCompilerPlugins": false,
+    "condition": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
   },
   "compileType": "miniprogram",
   "libVersion": "3.16.1",
   "appid": "wx275eba8a98290302",
   "projectname": "english-code",
   "condition": {},
-  "isGameTourist": false
+  "isGameTourist": false,
+  "simulatorPluginLibVersion": {},
+  "editorSetting": {}
 }

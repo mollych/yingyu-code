@@ -222,7 +222,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -249,7 +249,7 @@ __TENCENT_CHAOS_VM("sAF+3gFQkAHiA4ADtAJmjgFejgLcAZQCAPACAkpCgALYA5ABtgIMIhAkMBwQ
         RegExp = _RegExp;
     }
 }, [ "String", "replace", "RegExp", void 0, "module", "exports", "replaceAll", "concat", "splitSentenceWithMask" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/format.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

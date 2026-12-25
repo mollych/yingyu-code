@@ -378,7 +378,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -429,7 +429,7 @@ __TENCENT_CHAOS_VM("ZDrcDaQIKtgCAkCiAfQB2AIO2AKiAfQBSnDYAiqiAQJC7gLYAqIBZO4Czgie
         Math = _Math;
     }
 }, [ "require", "module", "exports", "Array", "from", "String", "length", "fill", null, "isArray", "slice", "sort", "position", void 0, "s", "value", "spans", "start", "audio", "find", "url", "f", "Number", "isInteger", "end", "join", "push", "id", "group", "label", "placed", "tone", "n", "done", "e", "sound", "ipa", "RegExp", "test", "fixed", "blocks", "slots", "buildBlocks", "Math", "random", "floor", "shuffle", "x", "left", "right", "y", "top", "bottom", "dropTarget" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/spelling-blocks.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

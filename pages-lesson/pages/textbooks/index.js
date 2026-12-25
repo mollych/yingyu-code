@@ -392,7 +392,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -431,7 +431,7 @@ __TENCENT_CHAOS_VM("FGo2EDwCMBgABjwYUBhiADwCMmJoGDwOPGgYFGA8PjxOPNABPN4BTjzaATzK
         String = _String;
     }
 }, [ "require", "key", "label", "Page", "isLoading", "error", "fullList", "list", "books", "booksLoading", "booksError", "stageTabs", "currentStage", "selectedID", "seriesTitle", "savedBookID", "bookCoverErrors", "bookScrollTarget", "entryMode", null, "resumeBook", "data", "length", void 0, "_ticket", "getSelectedBook", "from", "stage", "setData", "some", "id", "wx", "setNavigationBarTitle", "title", "init", "onLoad", "_returning", "Number", "applyStage", "onShow", "openBook", "resume", "bookUrl", "url", "showToast", "icon", "fail", "navigateTo", "redirectTo", "mark", "wrap", "prev", "next", "getCatalog", "sent", "_gone", "abrupt", "catch", "message", "stop", "filter", "_stageTag", "getSelection", "seriesByStage", "series_id", "find", "selectTextbook", "dataset", "currentTarget", "handleStageChange", "getBooks", "nextTick", "concat", "src", "String", "thumbnail", "bookCoverError", "saveSelectedBook", "selectBook", "retry", "onUnload" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-lesson/pages/textbooks/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

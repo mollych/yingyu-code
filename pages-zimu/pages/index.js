@@ -370,7 +370,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -409,7 +409,7 @@ __TENCENT_CHAOS_VM("BhAABiQABiIABjAABiwAQs4lABT+FzIeFgBAGgJKHB4aMhogAEASGAAmGhJE
         setTimeout = _setTimeout;
     }
 }, [ "require", "LETTERS", "GAMES", "createLetterPlayer", "Page", "letters", "games", "activeLetter", "earTraining", "heardCount", "completedGames", "soundHint", "data", "_player", "wx", "refreshProgress", void 0, "onLoad", "onShow", "read", "setData", "map", "upper", "toLowerCase", "lower", "tone", "heard", "includes", "length", "filter", "wins", "id", "completed", "currentTarget", "dataset", "letter", "stopEarTraining", "readLetter", "playLetter", "concat", "play", "push", "save", "end", "showToast", "title", "icon", "error", null, "_earTimer", "clearTimeout", "stop", "setTimeout", "toggleEarTraining", "mode", "some", "navigateTo", "url", "openGame", "openAnalysis", "practice", "onHide", "onUnload", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/pages/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

@@ -267,7 +267,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -300,7 +300,7 @@ __TENCENT_CHAOS_VM("BiwEAD4EAjYEBABIBAY+QAoquAU6NAIINAA0GAIKLCA0GAAYLAAOPCA0GD4o
         Array = _Array;
     }
 }, [ "require", "migrateID", "module", "exports", "wx", "getStorageSync", "Array", "isArray", "bookId", "pageId", "setStorageSync", void 0, "getProgress", "id", "title", "label", "saveProgress" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/utils/progress.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

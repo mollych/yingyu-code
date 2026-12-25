@@ -414,7 +414,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -465,7 +465,7 @@ __TENCENT_CHAOS_VM("IhgKThICNB4GEhICJFQiHhISIsY2hlA8HgYeTB7gAR7eAQYe0gEe3AEe6AEG
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "s", "value", "priority", "stars", "length", "push", "items", "n", "done", "f", "e", void 0, "require", "channels", "topicList", "Page", "mode", "title", "type", null, "topic", "groups", "loading", "error", "page", "hasMore", "data", "unit", "_unit", "decodeURIComponent", "setData", "wx", "setNavigationBarTitle", "topics", "openTopics", "Number", "some", "load", "onLoad", "_gone", "onUnload", "mark", "wrap", "prev", "next", "_ticket", "_requestedTopic", "_topics", "pageScrollTo", "scrollTop", "duration", "getKnowledgeTopics", "sent", "abrupt", "Error", "catch", "message", "openTopic", "stop", "currentTarget", "dataset", "key", "selectTopic", "find", "_targetPage", "getUnitKnowledge", "getTopicKnowledge", "getKnowledge", "has_more", "selectChannel", "retry", "step", "turnPage", "detail", "pageId", "pointId", "encodeURIComponent", "navigateTo", "url", "onSource" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/pages/knowledge/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

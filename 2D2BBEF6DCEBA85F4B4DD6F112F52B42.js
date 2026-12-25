@@ -407,7 +407,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -470,7 +470,7 @@ __TENCENT_CHAOS_VM("FnBmQBACDDYSAgx+SBIcfqpD3ic2agI2IjRqdmo0auQBasoBNGroAWrqATRq
         Date = _Date;
     }
 }, [ "mark", "wrap", "prev", "next", "filter", "meaning", "sound", void 0, "require", "length", "Promise", "all", "slice", "map", "book_id", "unit_id", "group_id", "getWord", "id", "sent", "toCard", "catch", "stop", null, "apply", "some", "Error", "abrupt", "title", "words", "wx", "getStorageSync", "Array", "isArray", "Number", "has", "word", "trim", "set", "phonetic", "img", "lessonIndex", "includes", "result", "reviewedAt", "Map", "getFavorites", "forEach", "s", "value", "word_id", "n", "done", "f", "e", "from", "values", "again", "new", "known", "module", "exports", "getWords", "practiceWords", "sort", "reviewRound", "Date", "now", "validID", "setStorageSync", "saveResult" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/wordbook.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

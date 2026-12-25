@@ -318,7 +318,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -333,7 +333,7 @@ __TENCENT_CHAOS_VM("9AGgAfYBPEJQlgPGAa4BCmC4AqoCRroCJvY/EPY/MgkYCgJC9j8CAEj2PwD2
         module = _module;
     }
 }, [ "module", "exports", "schemaVersion", "contentVersion", "sourceSnapshotDate", "seriesLevel", "bookGrades", "bookTitlePattern", "sourceScope", "id", "title", "stages", "group", "recommended", "word", "meaning", "stage", "phonicsWordId", "bookId", "groupId", "source", "status", "issues", "review", "words", "themes", void 0 ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/data/primary-themes.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

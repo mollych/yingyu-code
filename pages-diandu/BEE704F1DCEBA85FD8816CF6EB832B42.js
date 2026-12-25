@@ -344,7 +344,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -377,7 +377,7 @@ __TENCENT_CHAOS_VM("SBYWGBwCBioYHBgoAggeKiggKB4qGCACBh4YHBgcAgoqHhwgKCoeDBIoSBAQ
         Error = _Error;
     }
 }, [ "module", "exports", null, "audio", "stop", "destroy", void 0, "playbackRate", "setRate", "url", "onEnded", "onError", "Error", "onTimeUpdate", "end_ms", "start_ms", "currentTime", "startTime", "Math", "max", "Number", "src", "play", "createPlayer" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/utils/audio-player.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

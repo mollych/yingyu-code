@@ -343,7 +343,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -376,7 +376,7 @@ __TENCENT_CHAOS_VM("QBb0GtQGBCYmHDoCEioGOjo6KgYkFDpAFMQa8AMEHh5YFgJGLhwWFgJILhgc
         clearTimeout = _clearTimeout;
     }
 }, [ "require", "title", "subtitle", "symbol", "type", "hot", "_previewShown", "_hidden", "_gone", "canPractice", "setData", "practiceMenuOpen", "_practiceTimer", "setTimeout", "closePracticeMenu", void 0, "previewPracticeMenu", "clearTimeout", "data", "togglePracticeMenu", "currentTarget", "dataset", "mode", "some", "navigateTo", "choosePractice", "noop", "module", "exports", "modes", "menu", "includes", "practiceUrl", "source", "practiceWords", "book_id", "unit_id", "loadWords" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/lesson-practice.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

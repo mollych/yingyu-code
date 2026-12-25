@@ -240,7 +240,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -261,7 +261,7 @@ __TENCENT_CHAOS_VM("CiYUABoCDCQeJhoaFgICAioAHCoaFhwIIB4mGhIS0gGuA5QCQJgBjAN8TACy
         wx = _wx;
     }
 }, [ "Component", "showTips", "data", "wx", "checkIsAddedToMyMiniProgram", "added", "setData", void 0, "success", "ready", "lifetimes", "closeTips", "methods" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG components/my-top-tip/my-top-tip.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

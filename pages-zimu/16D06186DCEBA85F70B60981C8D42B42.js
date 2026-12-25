@@ -474,7 +474,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -501,7 +501,7 @@ __TENCENT_CHAOS_VM("FErqvQGslAEgRkZIKHIoggHmAQIW5gEA5gGCAcYCAmDqAuYBxgI+mgHqAuYB
         String = _String;
     }
 }, [ void 0, "beginPath", "moveTo", "arcTo", "closePath", "fillStyle", "fill", "strokeStyle", "lineWidth", "stroke", "arc", "Math", "PI", "length", "font", "concat", "textAlign", "textBaseline", "fillText", "save", "translate", "rotate", .45, "cos", "sin", "lineTo", "restore", "lineCap", "lineJoin", "setLineDash", "forEach", .25, .65, .7, 1.7, "feedback", "pop", .013, "choices", "value", "max", "time", "min", "globalAlpha", .5, "x", "y", .28, "floor", 1.4, .2, "shadowColor", "shadowBlur", "shadowOffsetY", "createLinearGradient", "addColorStop", .4, "good", 3.8, 4.6, "push", "radius", null, "demo", .15, .85, "size", "trace", "strokes", "map", 1.5, "done", "samples", .8, "cursor", "slice", "String", "atan2", .6, "target", "module", "exports", "WIDTH", "HEIGHT", "heightFor", "safeArea", "screenHeight", "bottom", "windowWidth", "windowHeight", "width", "height", "bottomPadding", "viewportLayout", "DEMO_STROKE_MS", "clearRect", "mode", "connection", "cards", "filter", "id", "letter", "card", "port", "bezierCurveTo", "matched", "find", "toLowerCase", "from", "point", "selected", "ids", "includes", "label", "w", "h", .3, 1.3, "completed", "board", "clue", "filled", "kind", "burst", "render", "hypot", "hitTest", "traceCoordinates" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/utils/scene.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

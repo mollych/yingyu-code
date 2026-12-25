@@ -431,7 +431,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -476,7 +476,7 @@ __TENCENT_CHAOS_VM("ajYCUmJwNgQ2YhgAYmKMAQA0MgI0WGIyMjQAGjZYYjJkNtg9ziFwHFTOHwI4
         Number = _Number;
     }
 }, [ "require", "getFavorites", "Page", "series", "books", "seriesIndex", "bookIndex", "unitData", "uniWords", "selsubindex", "loading", "loadingMore", "error", "total", "page", "expandedPosition", "legacyWord", "data", "_ticket", "setData", "reload", void 0, "onLoad", "withFavorites", "onShow", "onUnload", "current", "Set", "map", "word_id", "variants", "some", "has", "favorite", "message", "fail", "mark", "wrap", "prev", "next", "getSeries", "sent", "abrupt", "wx", "getStorageSync", "Math", "max", "findIndex", "series_id", "length", "loadBooks", "catch", "stop", null, "getBooks", "book_id", "loadUnits", "group_id", "getUnits", "saveSelection", "loadWords", "getWords", "items", "setStorageSync", "resetSelection", "Number", "detail", "value", "changeSeries", "changeBook", "currentTarget", "dataset", "index", "lstdatahandle", "concat", "loadMore", "has_phonics", "openWord", "position", "handleItemClick", "id", "chooseVariant", "navigateTo", "url", "switchTab", "toVocabList", "title", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/phonics/list.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

@@ -394,7 +394,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -445,7 +445,7 @@ __TENCENT_CHAOS_VM("RBAIACIEAGAEAkxSBAQ8IgA6TDwQXkyWDK4fDgIYIrwIACQSACICHiLOHQAs
         String = _String;
     }
 }, [ "wx", "getStorageSync", void 0, "Number", "isInteger", 4294967295, "Array", "isArray", "filter", "word_id", "count", "lastStudied", "module", "exports", "getFavoriteWords", "Set", "has", "delete", "add", "from", "setStorageSync", "toggleFavoriteWord", "getProgress", "Date", "concat", "getFullYear", "String", "getMonth", "padStart", "getDate", "recordWordStudy", "getFavorites", "toggleFavorite", "some", "push", "word", "phonetic", "book_id", "group_id", "meanings", "join", "meaning", "images", "img", "audio", "url", "sound", "getWordProgress", "recordStudy" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/phonics-learning.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

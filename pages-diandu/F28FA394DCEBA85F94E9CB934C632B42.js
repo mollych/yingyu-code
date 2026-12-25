@@ -379,7 +379,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -424,7 +424,7 @@ __TENCENT_CHAOS_VM("DDpEQjo4lilAOgJKbiI6BlxuIkImQCYCSCAiJiJ8ICJI8DJASAJE0AEUSCJI
         Number = _Number;
     }
 }, [ "Array", "isArray", "filter", void 0, "map", "en", "zh", "point_ids", "pointId", "point_numbers", "number", "point_texts", "english", "page_id", "pageId", "label", "note", "points", "length", "require", "type", "title", "mark", "module", "exports", "content", "pattern", "match", "RegExp", "replacements", "translation", "value", "replace", "s", "n", "done", "f", "e", "structure", "join", "topics", "id", "typeName", "category", "summary", "open", "prefix", "suffix", "hasSlot", "selected", "definition", "usage", "explanation", "rules", "memory_tip", "tip", "wrong", "correct", "reason", "examples", "concat", "more_examples", "sources", "Object", "keys", "Number", "name", "count", "unshift", "cards", "filters", "active", "topicFilters", "activeTopic", "buildPanel", "channels", "items", "key", "description", "priority", "slice", "stars", "topicList", "localTopics" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/components/knowledge-panel/model.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

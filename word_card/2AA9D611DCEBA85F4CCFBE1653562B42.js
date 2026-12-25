@@ -466,7 +466,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -541,7 +541,7 @@ __TENCENT_CHAOS_VM("aDACbC5IMDIAGMoPAnBiLkgYYsIqmBhaLggAFBYAVhYALggkBAAmBAIIIgQE
         Boolean = _Boolean;
     }
 }, [ "shift", "cancelled", "resolve", "run", "finally", void 0, "length", "get", "delete", "set", "concat", "contentVersion", "phonicsWordId", "source", "bookId", "groupId", "has", "Promise", "getWord", "book_id", "group_id", "reject", "then", "Number", "word_id", "String", "word", "trim", "toLowerCase", "Error", "size", "keys", "next", "value", "add", "wx", "getFileSystemManager", "unlink", "filePath", "fail", "s", "n", "done", "f", "e", "RegExp", "test", "downloadFile", "url", "timeout", "statusCode", "tempFilePath", "success", "audio", "find", "segments", "slice", "sort", "position", "map", "Set", "filter", "Boolean", "accessSync", "require", "Map", "module", "exports", "getDetail", "push", "mark", "wrap", "prev", "sent", "abrupt", "catch", "finish", "stop", null, "cancel", "all", "preload", "audioSource", "wordAudio", "invalidateAudio", "retainAudio", "releaseAudio" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/utils/theme-resources.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

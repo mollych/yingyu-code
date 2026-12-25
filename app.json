@@ -21,7 +21,7 @@
         "list": [
             {
                 "pagePath": "pages/index/index",
-                "text": "英语学习",
+                "text": "首页",
                 "iconPath": "static/my/home.png",
                 "selectedIconPath": "static/my/home-active.png"
             },
@@ -30,12 +30,6 @@
                 "text": "生词本",
                 "iconPath": "static/my/wordbook.png",
                 "selectedIconPath": "static/my/wordbook-active.png"
-            },
-            {
-                "pagePath": "pages/ziyuan/ziyuan",
-                "text": "幼小衔接",
-                "iconPath": "static/my/yy.png",
-                "selectedIconPath": "static/my/yy-active.png"
             }
         ]
     },

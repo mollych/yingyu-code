@@ -453,7 +453,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -516,7 +516,7 @@ __TENCENT_CHAOS_VM("fLoBAmwUBHIUggF8ugEUFGAAbLoBAq4BgAEUugG6AYgBAFa+AQJ2ZLoBvgEc
         String = _String;
     }
 }, [ "Array", "from", "word", "Set", "forEach", "toLowerCase", "add", void 0, "spans", "s", "value", "Number", "isInteger", "start", "end", "length", "slice", "join", "text", "n", "done", "f", "e", "map", "has", "active", "letters", "meanings", "meaning", "images", "find", "RegExp", "test", "image", null, "audio", "url", "audioURL", "require", "getPool", "decodeId", "classroomUrl", "createPlayer", "module", "exports", "kind", "group", "item", "examples", "loading", "error", "playing", "playingWord", "previous", "next", "exampleNote", "data", "_ticket", "_visible", "id", "_pool", "_player", "wx", "setData", "selectItem", "redirectTo", "onLoad", "_reload", "loadExamples", "onShow", "stop", "findIndex", "label", "replace", "writingFailed", "pageScrollTo", "scrollTop", "duration", "setNavigationBarTitle", "concat", "title", "currentTarget", "dataset", "changeItem", "mark", "wrap", "prev", "getLetterExamples", "sent", "getSoundExamples", "isArray", "items", "Error", "has_more", "abrupt", "filter", "String", "catch", "play", "playSound", "index", "word_id", "playWord", "imageError", "writingError", "navigateTo", "focus", "practice", "onHide", "onUnload", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG utils/classroom-detail.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

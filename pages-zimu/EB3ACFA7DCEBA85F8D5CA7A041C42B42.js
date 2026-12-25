@@ -480,7 +480,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -513,7 +513,7 @@ __TENCENT_CHAOS_VM("EEYsAEQCkgKOARJkAFBIEkZEEoYBSIgBSOYBSMoBSNgBiAFIygFIxgFI6AE0
         Number = _Number;
     }
 }, [ "length", void 0, "Math", "random", "slice", "floor", "mode", "target", "deck", "completed", "choices", "concat", "filter", "board", "every", "filled", "map", "letter", "clue", "find", "trace", "ceil", "hypot", .025, "push", "B", "C", "D", "G", "J", "O", "P", "Q", "R", "S", "U", "A", "includes", "min", .065, .4, "pow", "strokes", "samples", "stroke", "cursor", "active", "done", "require", "split", "id", "title", "subtitle", "skill", "color", "bg", "total", .5, .15, .18, .85, .82, .31, .58, .69, .25, .59, .74, .24, .38, .49, .62, .78, .75, .23, .64, .39, .3, .2, .7, .77, .52, .72, .79, .27, .73, .65, "E", "F", .68, .53, "H", "I", .83, .43, .28, .35, "K", "L", "M", "N", .32, .21, .34, .19, .81, .6, .26, .42, .56, .66, .91, .76, .48, .63, .17, "T", .29, .57, .71, "V", .12, .88, "W", .22, "X", .8, "Y", "Z", "module", "exports", "LETTERS", "GAMES", "shuffle", "mistakes", "awaiting", null, "selected", "cards", "reduce", "label", "matched", "toLowerCase", "createGame", "selectSeat", "choose", "nextRound", "createTrace", "Number", "isFinite", "x", "y", .1, .16, "tracePoint", "endTrace" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/utils/games.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

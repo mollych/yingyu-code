@@ -423,7 +423,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -468,7 +468,7 @@ __TENCENT_CHAOS_VM("VhwIADAEAFYWMAAeMABoLEYgHiwcaBJoGh4mAm4KLBIsWixaLFoSLFosWixa
         setTimeout = _setTimeout;
     }
 }, [ "require", "cn", "en", "listen_en", "listen_cn", "Page", "options", "info", "isLoading", "loadError", "modeTitle", "list", "item", "choices", "curIdx", "done", "allDone", "correctCount", "progressPercent", "feedback", "failWords", "imageFailed", "data", "setData", "type", "wx", "setNavigationBarTitle", "title", "audioCtx", "createInnerAudioContext", "onError", "showToast", "icon", void 0, "loadUnit", "onLoad", "mark", "wrap", "prev", "next", "loadWords", "getUnit", "sent", "_gone", "abrupt", "getQuestionList", "catch", "message", "stop", null, "retry", "clearAdvance", "buildQuestions", "words", "map", "question", "length", "prepareData", "Math", "round", "v", "pre", "s", "startsWith", "playWord", "_hidden", "currentTarget", "dataset", "playFeedback", "slice", "some", "id", "word_id", "push", "word", "scheduleAdvance", "choose", "clearTimeout", "_advanceTimer", "setTimeout", "nextOne", "sound_word", "src", "play", "imageError", "tryAgain", "onShow", "onHide", "destroy", "onUnload", "source", "concat", "book_id", "unit_id", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-lesson/pages/quiz/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

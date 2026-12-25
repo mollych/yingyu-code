@@ -381,7 +381,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -426,7 +426,7 @@ __TENCENT_CHAOS_VM("BhwcJhoCABoAGkoiAiJcIlwiXgIiXCJcIl4CIlwiXCJeAiKAASLEASLCAQIi
         Number = _Number;
     }
 }, [ "require", "buildPanel", "localTopics", "topicList", "Component", "Array", "type", "value", "items", "String", "mode", "properties", "cards", "filters", "active", "topicFilters", "activeTopic", "data", "_detached", void 0, "detached", "lifetimes", "_panel", "setData", "some", "Object", "keys", "topics", "length", "getKnowledgeTopics", "then", null, "map", "key", "title", "catch", "_catalog", "items,mode", "observers", "Number", "currentTarget", "dataset", "findIndex", "filter", "topic", "filterTopic", "card", "open", "toggle", "option", "replace", "pageId", "pointId", "triggerEvent", "source", "methods" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-diandu/components/knowledge-panel/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

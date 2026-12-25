@@ -363,7 +363,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -384,7 +384,7 @@ __TENCENT_CHAOS_VM("UiIuJiQkIm5cQAQQZGZAVlBuZBpQUD5Qgg0yPBgCChIWGCQQEhYmHh4YEABC
         module = _module;
     }
 }, [ "require", "createAudioSession", "module", "exports", null, "stop", void 0, "playing", "all", "length", "markReady", "audio", "onPlay", "onError", "onEnded", "obeyMuteSwitch", "src", "play", "createPlayback" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/course-playback.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

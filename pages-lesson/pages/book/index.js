@@ -348,7 +348,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -387,7 +387,7 @@ __TENCENT_CHAOS_VM("GkgGLhpILtAK7hkiICZK8hlcJggAIhAKUCoCLioAKlAiAmYoKiIKIiACXkIw
         encodeURIComponent = _encodeURIComponent;
     }
 }, [ "require", "Page", "isLoading", "error", "book_id", "book_name", "version_name", "book_cover", "units", "info", "wordCount", "currentStage", "data", "bookID", "id", "decode", "title", "bookName", "setData", "stage", "Number", "resource", "cover", "wx", "setNavigationBarTitle", "concat", "init", void 0, "onLoad", "mark", "wrap", "prev", "next", "getBook", "sent", "_gone", "catch", "message", "stop", null, "retry", "coverFailed", "coverError", "getWords", "length", "onShow", "switchTab", "url", "goToWordbook", "redirectTo", "change_book", "navigateTo", "currentTarget", "dataset", "tap_unit", "onUnload", "encodeURIComponent", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-lesson/pages/book/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

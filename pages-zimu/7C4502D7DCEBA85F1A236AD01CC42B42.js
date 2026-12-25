@@ -243,7 +243,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -270,7 +270,7 @@ __TENCENT_CHAOS_VM("FBAIABgIAigEACAkChCMBRYaAhoiEBoaGigAJh4iEBoYBAYUFBQeCAAQBAAU
         Array = _Array;
     }
 }, [ "require", "LETTERS", "module", "exports", "getStorageSync", "Array", "isArray", "heard", "filter", "includes", void 0, "wins", "read", "setStorageSync", "save" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/utils/progress.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

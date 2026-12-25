@@ -392,7 +392,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -461,7 +461,7 @@ __TENCENT_CHAOS_VM("DJYBQAAQlgGiNuIBSiwCRhoGLEosAjQwGiwQMOI7qC8MlAGuAQAmSCQ0LpQB
         Number = _Number;
     }
 }, [ "require", "getMiniProgramEnvVersion", "resolveRuntimeEnvConfig", "request", "withFeedback", "wx", "getAccountInfoSync", "miniProgram", "appId", "appVersion", "version", "concat", "configVersion", "permissionConfigUrl", "Page", "length", void 0, "onShareAppMessage", "getCurrentPages", "route", "title", "path", "onShareTimeline", "query", "App", "AppId", "AppVersion", "legacyApiUrl", "LegacyApiUrl", "getStorageSync", "token", null, "userInfo", "isAuto", "permissionConfigStatus", "globalData", "getLaunchOptionsSync", "from", "setStorageSync", "loadPermissionConfig", "onLaunch", "ensurePermissionConfig", "_permissionConfigPromise", "includes", "Promise", "resolve", "fetchPermissionConfig", "finally", "Array", "isArray", "isValidPermissionConfig", "mark", "wrap", "prev", "next", "Error", "url", "method", "needToken", "timeout", "sent", "catch", "console", "error", "applyPermissionConfig", "abrupt", "code", "pickVersionConfig", "data", "stop", "Number" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG app.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

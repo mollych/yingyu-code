@@ -353,7 +353,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -398,7 +398,7 @@ __TENCENT_CHAOS_VM("EhoKVBAYAmIWHBgcpgEc0gEczgEYHNABHOgBHEAYHK4BHN4BHOQBGBzIARxA
         Array = _Array;
     }
 }, [ "length", "Math", "floor", "random", void 0, "require", "getSightWord", "createAudioController", "playAudio", "safeDestroy", "Page", "paused", "word", "word_mp3", "checking", "btns", "pwords", "sentence_list", "data", "decodeURIComponent", "split", "Set", "filter", "has", "slice", "max", "size", "concat", "Array", "from", "setData", "sentence", "map", "sentence_mp3", "fileID", "sen_mp3", "onLoad", "player", "onReady", "onUnload", "currentTarget", "dataset", "src", "playsound", "ch", "findIndex", "playFeedback", "join", "onSel", "title", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/sight/practice.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

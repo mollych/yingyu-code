@@ -332,7 +332,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -353,7 +353,7 @@ __TENCENT_CHAOS_VM("Kkoi+hAsPgY2AiZiJDYaPD5iSjw8CjzkBikGUOIB7AJm1AKOA9oBkAPaA5gC
         module = _module;
     }
 }, [ "require", "LETTERS", "createAudioSession", "createFeedbackPlayer", "module", "exports", null, "stop", void 0, "length", "indexOf", "audio", "obeyMuteSwitch", "onPlay", "markReady", "start", "onEnded", "end", "onError", "error", "src", "concat", "play", "createLetterPlayer" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-zimu/utils/audio.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

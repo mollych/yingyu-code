@@ -389,7 +389,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -488,7 +488,7 @@ __TENCENT_CHAOS_VM("PDAIACgYADYYADAwCAIoJAAkJAAwDCgEABQoAA4UzqkBzgoAFAL6ATAQFFYU
         setTimeout = _setTimeout;
     }
 }, [ "require", "createSpeechRecognizer", "scoreSpeech", "ensureRecordAuth", "Component", "Boolean", "type", "value", "readerMode", "wordMode", "String", "sentenceTranslation", "hasReference", "recordOnly", "recordKey", "padCompact", "sentenceRaw", "sentenceTarget", "targetWord", null, "itemKey", "showHint", "compact", "micOnly", "hideTrigger", "inline", "hideTarget", "Number", "passScore", "properties", "recorderReady", "panelVisible", "pressRecording", "panelStatus", "panelMessage", "result", "recognizedText", "userRecords", "bestScore", "currentReplayPath", "replayingUserAudio", "inlinePassed", "data", "cancelRecording", "loadRecordHistory", void 0, "itemKey, sentenceRaw, sentenceTarget, targetWord, recordOnly, recordKey", "observers", "taskId", "componentDetached", "ensureRecognizer", "initReplayAudio", "attached", "replayAudio", "destroy", "detached", "lifetimes", "includes", "referenceBusy", "stopReplayAudio", "triggerEvent", "playReference", "onPressRecordEnd", "onPressRecordStart", "toggleRecord", "wx", "createInnerAudioContext", "onEnded", "setData", "onStop", "onError", "showToast", "title", "icon", "stop", "tempFilePath", "voiceFile", "filePath", "audioPath", "resultFilePath", "find", "extractRecordPath", "concat", "encodeURIComponent", "toLowerCase", "replace", "RegExp", "getRecordStorageKey", "Date", "now", "getHours", "padStart", "getMinutes", "getMonth", "getDate", "formatTime", "Array", "isArray", "filter", "path", "slice", "map", "createdAt", "timeLabel", "score", "label", "normalizeRecordList", "length", "getStorageSync", "readBestScore", "isFinite", "Math", "max", "apply", "setStorageSync", "saveBestScore", "Error", "saveRecordHistory", "Promise", "getFileSystemManager", "saveFile", "savedFilePath", "success", "fail", "persistRecordPath", "removeSavedFile", "mark", "wrap", "prev", "next", "sent", "isTaskCurrent", "abrupt", "storageKey", "catch", "some", "forEach", "addRecordHistory", "recognizer", "readOnce", "isReady", "stopRead", "id", "held", "started", "activeTask", "beginTask", "holdStopTimer", "clearTimeout", "message", "openPanel", "closePanel", "finishRecordError", "pressStartAt", "duration", "lang", "stopRequested", "onStart", "then", "targetSentence", "text", "raw", "overall", "level", "status", "finally", "error", "setTimeout", "onPressRecordCancel", "currentTarget", "dataset", "replayRecordPath", "replayRecord", "src", "play", "noop", "methods" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG components/follow-read/follow-read.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

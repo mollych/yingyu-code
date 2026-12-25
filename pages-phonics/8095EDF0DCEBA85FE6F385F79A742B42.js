@@ -173,7 +173,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -194,7 +194,7 @@ __TENCENT_CHAOS_VM("DgAuHuYBjgJw3ANWRrgB8AEAGgIABBoAGgAYAgIAFgIEBBYAFgIQEhBcEFwQ
         require = _require;
     }
 }, [ "module", "exports", "require", void 0 ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/utils/learning.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

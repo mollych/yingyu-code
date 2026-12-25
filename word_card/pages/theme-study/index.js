@@ -423,7 +423,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -480,7 +480,7 @@ __TENCENT_CHAOS_VM("GDACyAE+OjAwIAAQEj4wCBwYEnocUmwClAFYFgIIcGwWZv6RAVgUAAgaEBRG
         Array = _Array;
     }
 }, [ "require", "Page", "title", "themeId", "stage", "words", "current", null, "currentWord", "themeError", "loading", "loadError", "picture", "imageFailed", "phonetic", "sound", "playing", "dots", "segments", "letters", "ipaLetters", "activePosition", "canBlend", "blending", "followScore", "followTarget", "data", "length", void 0, "_ticket", "_queue", "getTheme", "theme", "getWords", "wordId", "findIndex", "phonicsWordId", "Number", "audio", "wx", "createInnerAudioContext", "onEnded", "_gone", "_hidden", "playNextRecording", "stopAudio", "onError", "invalidateAudio", "src", "showToast", "icon", "setData", "appearance", "id", "selectWord", "startPreload", "onLoad", "isInteger", "closeFollowRead", "_ipaRanges", "setStorageSync", "resumeKey", "Math", "floor", "GROUP_SIZE", "_autoReadWordId", "localPicture", "map", "active", "highlight", "loadDetail", "mark", "wrap", "prev", "next", "abrupt", "getDetail", "sent", "display_phonetic", "find", "url", "preparePhonics", "playEntryReading", "catch", "stop", "prevWord", "nextWord", "_preload", "preload", "slice", "concat", "cancel", "stopPreload", "navigateBack", "redirectTo", "fail", "backToAtlas", "releaseRecording", "playCardWord", "playWord", "position", "_playingSource", "releaseAudio", "push", "apply", "sort", "tone", "every", "String", "ipa", "replace", "RegExp", "indexOf", "start", "end", "Array", "from", "word", "spans", "some", "text", "index", "shift", "audioSource", "retainAudio", "play", "currentTarget", "dataset", "playSegment", "playBlend", "selectComponent", "closePanel", "openPanel", "openFollowRead", "onFollowPanelOpen", "detail", "status", "itemKey", "result", "overall", "onFollowResult", "navigateTo", "source", "bookId", "groupId", "openPhonics", "imageError", "retryImage", "onShow", "onHide", "destroy", "onUnload", "path", "onShareAppMessage" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG word_card/pages/theme-study/index.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");

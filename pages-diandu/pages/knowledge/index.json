@@ -3,5 +3,8 @@
     "navigationBarBackgroundColor": "#FFF7E6",
     "navigationBarTextStyle": "black",
     "backgroundColor": "#F1F8D8",
-    "backgroundTextStyle": "dark"
+    "backgroundTextStyle": "dark",
+    "usingComponents": {
+        "knowledge-panel": "/pages-diandu/components/knowledge-panel/index"
+    }
 }

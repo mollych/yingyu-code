@@ -360,7 +360,7 @@ var __TENCENT_CHAOS_VM = function() {
     };
 }();
 
-function a(b, a) {
+function __decomp_instanceof(b, a) {
     if (null != a && "undefined" != typeof Symbol && a[Symbol.hasInstance]) {
         return !!a[Symbol.hasInstance](b);
     }
@@ -393,7 +393,7 @@ __TENCENT_CHAOS_VM("ZFgCYhASWAxkEBJGZGQiAjYUBiJkIgJiHhQiDCYeFF4oRihkFAJYbBIUVBRs
         getCurrentPages = _getCurrentPages;
     }
 }, [ "require", "getLesson", "resolveStage", "makeQuestion", "answerBlock", "createPlayback", "shuffle", "Page", "valid", "stage", "stageLabel", "mode", null, "current", "index", "total", "filled", "slots", "choices", "message", "complete", "finished", "playing", "data", "lessonId", "id", "ticket", "player", "wx", "setData", void 0, "showToast", "title", "icon", "setNavigationBarTitle", "label", "loadPractice", "onLoad", "mark", "wrap", "prev", "next", "loading", "error", "sent", "abrupt", "lesson", "restart", "catch", "stop", "round", "words", "slice", "length", "showWord", "question", "answer", "map", "text", "play", "audio", "currentTarget", "dataset", "value", "correct", "playFeedback", "choose", "getCurrentPages", "route", "options", "navigateBack", "redirectTo", "url", "returnToLesson", "current.image", "imageError", "onHide", "onUnload", "path", "onShareAppMessage", "query", "onShareTimeline" ], function h(c, e, d) {
-    if (!a(c, Error) || !d || 0 == d.length) return c;
+    if (!__decomp_instanceof(c, Error) || !d || 0 == d.length) return c;
     var f = " [DEBUG pages-phonics/pages/course/practice.js:";
     var g = f + d[0] + "]";
     var e = c.stack.split("\n");
