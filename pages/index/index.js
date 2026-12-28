@@ -12,14 +12,14 @@ Page({
                 id: "chinese",
                 title: "语文",
                 type: "app",
-                appId: "wxc501ae2239fdde30",
+                appId: "wx90857b5433a7942f",
                 path: "pages/index/index"
             },
             {
                 id: "math",
                 title: "数学",
                 type: "app",
-                appId: "wxd31e580ae7c8ee97",
+                appId: "wxc6110ab55291081a",
                 path: "pages/index/index"
             },
             {

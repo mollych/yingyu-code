@@ -33,7 +33,7 @@
         <view class="col home-feature-row">
             <navigator class="item-b new-diandu-link" url="/pages-diandu/pages/home/index">
                 <view>
-                    <text class="home-new-badge">新版</text>英语课本点读<text class="small-txt">听原音 · 练跟读 · 读懂每一句</text>
+                    <text class="home-new-badge">新版</text>课本点读<text class="small-txt">听原音 · 练跟读 · 读懂每一句</text>
                 </view>
             </navigator>
         </view>
